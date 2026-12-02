@@ -12,7 +12,7 @@
 
 ; Keep AppVersion in step with the version in Cargo.toml.
 #define AppName "xrs"
-#define AppVersion "1.0.0"
+#define AppVersion "1.0.1"
 #define AppPublisher "xrs contributors"
 #define AppExeName "xrs.exe"
 #define AppId "{{B0E9A8F4-1F9C-4D3E-9C0B-6E1D2F7A5C11}"
