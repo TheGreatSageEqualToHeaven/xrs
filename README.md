@@ -18,6 +18,10 @@ phone width up to wide screens, and keyboard navigation.
   <img src="docs/images/explore-narrow.png" alt="Explore in a narrow window" width="45%">
 </p>
 
+It stays light, too: here is xrs sitting on Explore in Task Manager.
+
+![xrs in Task Manager: 0.1% CPU and 86.4 MB of memory](docs/images/task-manager.png)
+
 > **Unofficial.** xrs is not affiliated with, endorsed by or connected to X Corp.
 > "X" and "Twitter" are trademarks of X Corp. xrs talks to the same private web
 > API that x.com uses, signed in with your own browser session. That is against
