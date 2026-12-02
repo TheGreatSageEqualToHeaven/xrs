@@ -8,6 +8,16 @@ rendered by the app on the GPU. The look and behaviour follow x.com closely,
 including the Light, Dim and Lights out themes, the responsive layout from
 phone width up to wide screens, and keyboard navigation.
 
+![Explore in a wide window](docs/images/explore-wide.jpg)
+
+![A profile page](docs/images/profile-wide.png)
+
+<p align="center">
+  <img src="docs/images/profile-narrow.png" alt="A profile in a narrow window" width="45%">
+  &nbsp;
+  <img src="docs/images/explore-narrow.png" alt="Explore in a narrow window" width="45%">
+</p>
+
 > **Unofficial.** xrs is not affiliated with, endorsed by or connected to X Corp.
 > "X" and "Twitter" are trademarks of X Corp. xrs talks to the same private web
 > API that x.com uses, signed in with your own browser session. That is against
