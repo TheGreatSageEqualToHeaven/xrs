@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_play.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Play (filled)">
+<path d="M21 12 4 2v20l17,-10Z" fill="currentColor"/>
+</svg>

@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_bookmark_collections.xml | original fillColor/strokeColor: #ff000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Bookmark Collections (filled)">
+<path d="M2.998,8.5c0,-1.38 1.119,-2.5 2.5,-2.5h9c1.381,0 2.5,1.12 2.5,2.5v14.12l-7,-3.5 -7,3.5V8.5ZM18.5,2H8.998c-1.105,0 -2,0.9 -2,2H18.5c0.276,0 0.5,0.22 0.5,0.5v9.82l-0.002,-0.01v2.28L21,17.68V4.5C21,3.12 19.881,2 18.5,2Z" fill="currentColor"/>
+</svg>

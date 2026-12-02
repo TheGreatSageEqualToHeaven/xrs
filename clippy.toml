@@ -1,0 +1,20 @@
+# Thresholds for lints configured in Cargo.toml [lints.clippy].
+too-many-lines-threshold = 80
+too-many-arguments-threshold = 6
+cognitive-complexity-threshold = 20
+type-complexity-threshold = 250
+excessive-nesting-threshold = 6
+allow-unwrap-in-tests = true
+allow-expect-in-tests = true
+allow-panic-in-tests = true
+allow-print-in-tests = true
+avoid-breaking-exported-api = false
+
+disallowed-methods = [
+  { path = "std::thread::sleep", reason = "never block; use cx.background_executor().timer(..) or a dedicated worker" },
+  { path = "std::process::exit", reason = "return an error or call cx.quit() so destructors run" },
+]
+disallowed-types = [
+  { path = "std::sync::Mutex", reason = "use parking_lot::Mutex (no poisoning, no unwrap on lock)" },
+  { path = "std::sync::RwLock", reason = "use parking_lot::RwLock" },
+]

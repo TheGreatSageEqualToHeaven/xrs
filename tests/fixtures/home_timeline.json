@@ -1,0 +1,1 @@
+{"instructions":[{"type":"TimelineAddEntries","entries":[{"entryId":"tweet-100","content":{"itemContent":{"tweet_results":{"result":{"rest_id":"100","legacy":{"full_text":"Hello timeline","favorite_count":4},"views":{"count":"102"}}}}}},{"entryId":"cursor-top-1","content":{"value":"TOP"}},{"entryId":"cursor-bottom-1","content":{"value":"BOTTOM"}}]}]}

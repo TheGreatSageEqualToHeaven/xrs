@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_lists.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Lists (filled)">
+<path d="M6.50195 2C4.56898 2 3.002 3.56704 3.00195 5.5V18.5C3.00195 20.433 4.56896 22 6.50195 22H17.502C19.4349 21.9999 21.002 20.433 21.002 18.5V5.5C21.0019 3.56708 19.4349 2.00007 17.502 2H6.50195ZM16.002 14H8.00195V12H16.002V14ZM16.002 10H8.00195V8H16.002V10Z" fill="currentColor" fill-rule="evenodd"/>
+</svg>

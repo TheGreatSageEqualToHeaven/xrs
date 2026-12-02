@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_arrow_left_curved.xml | original fillColor/strokeColor: #ffffff | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="10.0" height="8.0" viewBox="0 0 10.0 8.0" role="img" aria-label="Curved reply arrow">
+<path d="M2.893 4.065L4.326 5.5 3.442 6.38 0.5 3.44 3.442 0.5l0.884 0.88,-1.433 1.435h3.241c1.864 0 3.375 1.51 3.375 3.375v1.75h-1.25V6.19c0,-1.175,-0.952,-2.125,-2.125,-2.125H2.893z" fill="currentColor" fill-opacity="0.7"/>
+</svg>

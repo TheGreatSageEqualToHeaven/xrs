@@ -1,0 +1,5 @@
+<!-- Source: res/drawable/ic_vector_camera_live_stroke.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Go live camera">
+<path d="M12 22C6.486 22 2 17.513 2 12S6.486 2 12 2s10 4.486 10 10,-4.486 10,-10 10zm0,-18.5c-4.687 0,-8.5 3.813,-8.5 8.5s3.813 8.5 8.5 8.5 8.5,-3.813 8.5,-8.5,-3.813,-8.5,-8.5,-8.5z" fill="currentColor"/>
+<path d="M12.024 6.335c-.516 0,-1.01,.07,-1.48,.186,.776,.34 1.32 1.105 1.32 2 0 1.205,-.988 2.183,-2.206 2.183S7.45 9.726 7.45 8.52v-.01c-.755,.965,-1.203 2.187,-1.203 3.543 0 2.91 2.514 5.4 5.776 5.4 2.94 0 5.456,-2.488 5.456,-5.4 0,-3.23,-2.515,-5.718,-5.456,-5.718z" fill="currentColor"/>
+</svg>

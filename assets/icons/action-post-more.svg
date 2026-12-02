@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_post_more.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Post overflow">
+<path d="M3 9C3 9.55228 3.44772 10 4 10H20C20.5523 10 21 9.55228 21 9C21 8.44772 20.5523 8 20 8H4C3.44772 8 3 8.44772 3 9ZM11 16C11 16.5523 11.4477 17 12 17H20C20.5523 17 21 16.5523 21 16C21 15.4477 20.5523 15 20 15H12C11.4477 15 11 15.4477 11 16Z" fill="currentColor"/>
+</svg>

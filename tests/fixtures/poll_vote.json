@@ -1,0 +1,55 @@
+{
+  "card": {
+    "name": "poll2choice_text_only",
+    "binding_values": [
+      {
+        "key": "choice1_label",
+        "value": {
+          "string_value": "Synthetic yes"
+        }
+      },
+      {
+        "key": "choice1_count",
+        "value": {
+          "string_value": "11"
+        }
+      },
+      {
+        "key": "choice2_label",
+        "value": {
+          "string_value": "Synthetic no"
+        }
+      },
+      {
+        "key": "choice2_count",
+        "value": {
+          "string_value": "4"
+        }
+      },
+      {
+        "key": "selected_choice",
+        "value": {
+          "string_value": "1"
+        }
+      },
+      {
+        "key": "counts_are_final",
+        "value": {
+          "string_value": "false"
+        }
+      },
+      {
+        "key": "card_uri",
+        "value": {
+          "string_value": "card://synthetic-poll"
+        }
+      },
+      {
+        "key": "api",
+        "value": {
+          "string_value": "capi://passthrough/1"
+        }
+      }
+    ]
+  }
+}

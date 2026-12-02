@@ -1,0 +1,5 @@
+<!-- Source: res/drawable/ic_vector_person.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Profile (filled)">
+<path d="M12 13C16.4183 13 20 16.5817 20 21V22H4V21C4 16.5817 7.58172 13 12 13Z" fill="currentColor"/>
+<path d="M12 2C14.4853 2 16.5 4.01472 16.5 6.5C16.5 8.98528 14.4853 11 12 11C9.51472 11 7.5 8.98528 7.5 6.5C7.5 4.01472 9.51472 2 12 2Z" fill="currentColor"/>
+</svg>

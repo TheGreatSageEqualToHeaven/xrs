@@ -1,0 +1,18 @@
+/target
+/target-*/
+*.apk
+*.xapk
+*.log
+.DS_Store
+/refs/xapk-extracted/
+/refs/apk-decoded/
+/vendor/mpv/*.dll
+# Packaging output (scripts\package.cmd).
+/dist
+# Build and packaging leftovers that must never be committed.
+*.zip
+*.pdb
+# Local secrets and keys.
+.env*
+*.pem
+*.key

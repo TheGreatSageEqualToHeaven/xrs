@@ -1,0 +1,105 @@
+{
+  "data": {
+    "search_by_raw_query": {
+      "search_timeline": {
+        "timeline": {
+          "instructions": [
+            {
+              "type": "TimelineAddEntries",
+              "entries": [
+                {
+                  "entryId": "user-111",
+                  "sortIndex": "111",
+                  "content": {
+                    "entryType": "TimelineTimelineItem",
+                    "__typename": "TimelineTimelineItem",
+                    "itemContent": {
+                      "itemType": "TimelineUser",
+                      "__typename": "TimelineUser",
+                      "userDisplayType": "User",
+                      "user_results": {
+                        "result": {
+                          "__typename": "User",
+                          "id": "VXNlcjoxMTE=",
+                          "rest_id": "111",
+                          "is_blue_verified": true,
+                          "core": {
+                            "screen_name": "ada",
+                            "name": "Ada Lovelace"
+                          },
+                          "avatar": {
+                            "image_url": "https://pbs.twimg.com/profile_images/111/ada_normal.jpg"
+                          },
+                          "legacy": {
+                            "followers_count": 1200,
+                            "description": "Compilers, notes and the first algorithm.",
+                            "screen_name": "ada",
+                            "name": "Ada Lovelace"
+                          },
+                          "relationship_perspectives": {
+                            "following": false
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "entryId": "user-222",
+                  "sortIndex": "222",
+                  "content": {
+                    "itemContent": {
+                      "itemType": "TimelineUser",
+                      "user_results": {
+                        "result": {
+                          "__typename": "User",
+                          "rest_id": "222",
+                          "core": {
+                            "screen_name": "grace",
+                            "name": "Grace Hopper"
+                          },
+                          "avatar": {
+                            "image_url": "https://pbs.twimg.com/profile_images/222/grace_normal.jpg"
+                          },
+                          "legacy": {
+                            "followers_count": 3400,
+                            "description": "Compilers"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "entryId": "user-111-repeat",
+                  "content": {
+                    "itemContent": {
+                      "itemType": "TimelineUser",
+                      "user_results": {
+                        "result": {
+                          "rest_id": "111",
+                          "core": {
+                            "screen_name": "ada",
+                            "name": "Ada Lovelace"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "entryId": "cursor-bottom-1",
+                  "content": {
+                    "entryType": "TimelineTimelineCursor",
+                    "value": "PEOPLE-NEXT",
+                    "cursorType": "Bottom"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

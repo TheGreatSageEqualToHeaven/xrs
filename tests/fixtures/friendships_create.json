@@ -1,0 +1,16 @@
+{
+  "id": 42,
+  "id_str": "42",
+  "name": "Grace Hopper",
+  "screen_name": "grace",
+  "location": "Arlington",
+  "description": "Compiler pioneer",
+  "followers_count": 1201,
+  "friends_count": 30,
+  "statuses_count": 90,
+  "following": true,
+  "followed_by": false,
+  "following_requested": false,
+  "notifications": false,
+  "profile_image_url_https": "https://img.test/grace_normal.png"
+}

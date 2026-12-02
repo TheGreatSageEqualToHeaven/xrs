@@ -1,0 +1,5 @@
+<!-- Source: res/drawable/ic_vector_pencil.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Pencil (filled)">
+<path d="M17.3906 11.8044L10.0459 19.4167C9.37191 20.1152 8.46631 20.5441 7.49902 20.6247L3 20.9997L3.375 16.5007C3.45561 15.5334 3.8855 14.6288 4.58398 13.9548L12.1953 6.60911L17.3906 11.8044Z" fill="currentColor"/>
+<path d="M15.2061 3.70482C16.6185 2.34224 18.8622 2.3621 20.25 3.74974C21.6379 5.13761 21.6578 7.38223 20.2949 8.79466L18.7793 10.365L13.6348 5.22044L15.2061 3.70482Z" fill="currentColor"/>
+</svg>

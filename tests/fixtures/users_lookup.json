@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1000000000000000000,
+    "id_str": "1000000000000000002",
+    "name": "Ada Example",
+    "screen_name": "adaexample",
+    "profile_image_url_https": "https://example.invalid/ada.png",
+    "verified": false
+  },
+  {
+    "id": 1000000000000000000,
+    "id_str": "1000000000000000003",
+    "name": "Bob Example",
+    "screen_name": "bobexample",
+    "profile_image_url_https": "https://example.invalid/bob.png",
+    "verified": true
+  }
+]

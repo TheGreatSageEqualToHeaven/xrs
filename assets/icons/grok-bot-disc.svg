@@ -1,0 +1,5 @@
+<!-- Source: x-web promo card grokBotMark (dom/home.html): the white disc, a
+     53.9 x 45.1 ellipse centred in its 54px box. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="54.0" height="54.0" viewBox="0 0 54.0 54.0" role="img" aria-label="Grok Bot disc">
+<ellipse cx="27.0" cy="27.0" rx="26.95" ry="22.54" fill="currentColor"/>
+</svg>

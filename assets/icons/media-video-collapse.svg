@@ -1,0 +1,7 @@
+<!-- Source: res/drawable/ic_vector_video_collapse.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Collapse video">
+<path d="M10 21H8V16H3V14H10V21Z" fill="currentColor"/>
+<path d="M21 16H16V21H14V14H21V16Z" fill="currentColor"/>
+<path d="M10 10H3V8H8V3H10V10Z" fill="currentColor"/>
+<path d="M16 8H21V10H14V3H16V8Z" fill="currentColor"/>
+</svg>

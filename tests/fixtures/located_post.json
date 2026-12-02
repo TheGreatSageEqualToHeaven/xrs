@@ -1,0 +1,19 @@
+{
+  "rest_id": "123",
+  "legacy": {
+    "full_text": "Fixture post with a place.",
+    "place": {
+      "id": "fixture-port",
+      "name": "Port Sample",
+      "full_name": "Port Sample, Testland",
+      "place_type": "city"
+    },
+    "geo": {
+      "place_id": "fixture-port",
+      "coordinates": [
+        0,
+        0
+      ]
+    }
+  }
+}

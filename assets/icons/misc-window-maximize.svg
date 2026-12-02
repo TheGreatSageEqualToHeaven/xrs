@@ -1,0 +1,4 @@
+<!-- Authored for the client-side Windows titlebar, not converted from the APK. Windows 11 caption glyph: 10x10 hollow square, 1px hairline, neutral stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="10.0" height="10.0" viewBox="0 0 10.0 10.0" role="img" aria-label="Maximize">
+<rect x="0.5" y="0.5" width="9.0" height="9.0" stroke="currentColor" stroke-width="1" fill="none"/>
+</svg>

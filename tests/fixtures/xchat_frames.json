@@ -1,0 +1,17 @@
+{
+  "note": "Synthetic XChat chat-socket frames: hex payloads in the observed TBinaryProtocol layout.",
+  "frames": [
+    {
+      "direction": "received",
+      "opcode": 2,
+      "hex": "0c00020c000802000101000000",
+      "what": "control struct {2: {8: bool true}}"
+    },
+    {
+      "direction": "sent",
+      "opcode": 2,
+      "hex": "8001000001000000030000000473796e630b00010000000973796e74686574696300",
+      "what": "framed message 'sync' with one text argument"
+    }
+  ]
+}

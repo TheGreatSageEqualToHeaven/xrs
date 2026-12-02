@@ -1,0 +1,64 @@
+{
+  "instructions": [
+    {
+      "type": "TimelineAddEntries",
+      "entries": [
+        {
+          "entryId": "tweet-1",
+          "content": {
+            "__typename": "TimelineTimelineItem",
+            "entryType": "TimelineTimelineItem",
+            "feedbackInfo": {
+              "feedbackKeys": [
+                "key-2"
+              ]
+            },
+            "itemContent": {
+              "__typename": "TimelineTweet",
+              "tweet_results": {
+                "result": {
+                  "rest_id": "900",
+                  "core": {
+                    "user_results": {
+                      "result": {
+                        "core": {
+                          "name": "Sample Poster",
+                          "screen_name": "sampleposter"
+                        }
+                      }
+                    }
+                  },
+                  "legacy": {
+                    "full_text": "a post"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "responseObjects": {
+    "feedbackActions": [
+      {
+        "key": "key-1",
+        "value": {
+          "prompt": "This post isn’t relevant",
+          "feedbackType": "NotRelevant",
+          "feedbackUrl": "/2/timeline/feedback.json?feedback_type=NotRelevant",
+          "confirmation": "Thanks. You’ll see fewer posts like this."
+        }
+      },
+      {
+        "key": "key-2",
+        "value": {
+          "prompt": "Not interested in this post",
+          "feedbackType": "DontLike",
+          "feedbackUrl": "/2/timeline/feedback.json?feedback_type=DontLike",
+          "confirmation": "Thanks. X will use this to make your timeline better."
+        }
+      }
+    ]
+  }
+}

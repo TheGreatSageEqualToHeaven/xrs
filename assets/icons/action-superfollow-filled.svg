@@ -1,0 +1,6 @@
+<!-- Source: res/drawable/ic_vector_superfollow.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Superfollow (filled)">
+<path d="M18.8223 16.6797L21.7793 17.1094L19.6396 19.1953L20.1455 22.1406L17.5 20.75L14.8545 22.1406L15.3604 19.1953L13.2207 17.1094L16.1777 16.6797L17.5 14L18.8223 16.6797Z" fill="currentColor"/>
+<path d="M12 13C13.2119 13 14.3603 13.2706 15.3896 13.7529L14.8486 14.8506L12.5 15.1924C12.1235 15.2473 11.8109 15.5112 11.6934 15.873L11.2588 17.2119C11.1412 17.5739 11.2392 17.9717 11.5117 18.2373L13.2109 19.8936L12.8496 22H4V21C4 16.5817 7.58172 13 12 13Z" fill="currentColor"/>
+<path d="M12 2C14.4853 2 16.5 4.01472 16.5 6.5C16.5 8.98528 14.4853 11 12 11C9.51472 11 7.5 8.98528 7.5 6.5C7.5 4.01472 9.51472 2 12 2Z" fill="currentColor"/>
+</svg>

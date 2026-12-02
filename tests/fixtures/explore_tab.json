@@ -1,0 +1,91 @@
+{
+  "data": {
+    "timeline": {
+      "timeline": {
+        "instructions": [
+          {
+            "type": "TimelineClearCache"
+          },
+          {
+            "type": "TimelineTerminateTimeline",
+            "direction": "Top"
+          },
+          {
+            "type": "TimelineAddEntries",
+            "entries": [
+              {
+                "entryId": "frame-GlobalTrending",
+                "content": {
+                  "entryType": "TimelineTimelineItem",
+                  "clientEventInfo": {
+                    "component": "TrendingJetfuelGlobalTrending"
+                  },
+                  "itemContent": {
+                    "__typename": "TimelineFrame",
+                    "itemType": "TimelineFrame",
+                    "height": 180,
+                    "payload": "AQVoZWxsbwAVL2dsb2JhbC10cmVuZGluZy9ob21lCx9odHRwczovL2V4YW1wbGUudGVzdC9iYW5uZXIucG5nAA9HbG9iYWwgVHJlbmRpbmcAFlRoZSBtb3N0IHBvcHVsYXIgcG9zdHMAFS9nbG9iYWwtdHJlbmRpbmcvaG9tZQAHRXhwbG9yZQ=="
+                  }
+                }
+              },
+              {
+                "entryId": "trend-First",
+                "content": {
+                  "entryType": "TimelineTimelineItem",
+                  "itemContent": {
+                    "__typename": "TimelineTrend",
+                    "itemType": "TimelineTrend",
+                    "name": "First trend",
+                    "rank": "1",
+                    "trend_metadata": {
+                      "domain_context": "Trending in Germany"
+                    },
+                    "trend_url": {
+                      "url": "twitter://search/?query=First",
+                      "urlType": "DeepLink"
+                    }
+                  }
+                }
+              },
+              {
+                "entryId": "trend-Second",
+                "content": {
+                  "entryType": "TimelineTimelineItem",
+                  "itemContent": {
+                    "__typename": "TimelineTrend",
+                    "itemType": "TimelineTrend",
+                    "name": "Second trend",
+                    "rank": "2",
+                    "trend_metadata": {
+                      "domain_context": "Sports · Trending"
+                    },
+                    "trend_url": {
+                      "url": "twitter://search/?query=Second",
+                      "urlType": "DeepLink"
+                    }
+                  }
+                }
+              },
+              {
+                "entryId": "cursor-top-3",
+                "content": {
+                  "entryType": "TimelineTimelineCursor",
+                  "cursorType": "Top",
+                  "value": "TOP"
+                }
+              },
+              {
+                "entryId": "cursor-bottom-4",
+                "content": {
+                  "entryType": "TimelineTimelineCursor",
+                  "cursorType": "Bottom",
+                  "value": "TAB-BOTTOM"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

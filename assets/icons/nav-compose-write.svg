@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_write.xml | original fillColor/strokeColor: #ff000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Write / post">
+<path d="M21.15,6.232c0.97,0.977 0.97,2.559 0,3.536L9.91,21H3v-6.914L14.23,2.854c0.98,-0.977 2.56,-0.977 3.54,0l3.38,3.378ZM14.75,19l-2,2H21v-2h-6.25Z" fill="currentColor"/>
+</svg>

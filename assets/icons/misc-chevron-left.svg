@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_chevron_left.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Chevron left">
+<path d="M14.9141 6L8.91406 12L14.9141 18L13.5 19.4141L6.08594 12L13.5 4.58594L14.9141 6Z" fill="currentColor"/>
+</svg>

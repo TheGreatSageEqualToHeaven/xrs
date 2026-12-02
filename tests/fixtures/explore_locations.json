@@ -1,0 +1,22 @@
+[
+  {
+    "place_id": "-7293673535050703919",
+    "name": "Afghanistan",
+    "location_type": "Country"
+  },
+  {
+    "place_id": "23424829",
+    "name": "Germany",
+    "location_type": "Country"
+  },
+  {
+    "place_id": "23424975",
+    "name": "United Kingdom",
+    "location_type": "Country"
+  },
+  {
+    "place_id": "23424977",
+    "name": "United States",
+    "location_type": "Country"
+  }
+]

@@ -1,0 +1,5 @@
+<!-- Source: res/drawable/ic_vector_history.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="History">
+<path d="M12 2.5C17.2465 2.5002 21.5 6.75342 21.5 12C21.5 17.2466 17.2465 21.4998 12 21.5C7.13089 21.4998 3.11871 17.8371 2.56543 13.1162L4.55176 12.8838C4.98842 16.6088 8.15734 19.4998 12 19.5C16.142 19.4998 19.5 16.142 19.5 12C19.5 7.85799 16.142 4.5002 12 4.5C9.78014 4.50011 7.78509 5.46523 6.41113 7H9.5V9H3.5V3H5.5V5.07324C7.1987 3.47859 9.48466 2.5001 12 2.5Z" fill="currentColor"/>
+<path d="M13 11.5859L16.207 14.793L14.793 16.207L11 12.4141V8H13V11.5859Z" fill="currentColor"/>
+</svg>

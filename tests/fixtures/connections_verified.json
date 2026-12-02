@@ -1,0 +1,76 @@
+{
+  "data": {
+    "user": {
+      "result": {
+        "__typename": "User",
+        "timeline": {
+          "instructions": [
+            {
+              "type": "TimelineAddEntries",
+              "entries": [
+                {
+                  "entryId": "user-201",
+                  "content": {
+                    "__typename": "TimelineTimelineItem",
+                    "entryType": "TimelineTimelineItem",
+                    "itemContent": {
+                      "__typename": "TimelineUser",
+                      "itemType": "TimelineUser",
+                      "userDisplayType": "User",
+                      "user_results": {
+                        "result": {
+                          "__typename": "User",
+                          "rest_id": "201",
+                          "is_blue_verified": true,
+                          "verification": {
+                            "verified": true,
+                            "verified_type": "Blue"
+                          },
+                          "core": {
+                            "name": "Verified Org",
+                            "screen_name": "verifiedorg",
+                            "created_at": "Tue Aug 12 18:03:42 +0000 2014"
+                          },
+                          "avatar": {
+                            "image_url": "https://example.test/avatars/verifiedorg.jpg"
+                          },
+                          "profile_bio": {
+                            "description": "A business account"
+                          },
+                          "relationship_perspectives": {
+                            "following": false,
+                            "followed_by": false
+                          },
+                          "relationship_counts": {
+                            "followers": 100,
+                            "following": 42
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "entryId": "cursor-top-2",
+                  "content": {
+                    "entryType": "TimelineTimelineCursor",
+                    "cursorType": "Top",
+                    "value": "TOP"
+                  }
+                },
+                {
+                  "entryId": "cursor-bottom-2",
+                  "content": {
+                    "entryType": "TimelineTimelineCursor",
+                    "cursorType": "Bottom",
+                    "value": "VERIFIED-BOTTOM"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

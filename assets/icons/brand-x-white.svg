@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_logo_x.xml | original fillColor/strokeColor: #ffffff | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="96.0" height="96.0" viewBox="0 0 96.0 96.0" role="img" aria-label="X logo (white)">
+<path d="M88.5009 88L57.0597 42.1374L86.3938 8H76.1838L52.5218 35.5436L33.6569 8H7.9205L38.2272 52.2064L7.4667 88H17.677L42.7651 58.8L62.7967 88H88.5009ZM30.2859 14.4312L76.3134 81.5688H66.1354L20.108 14.4312H30.2859Z" fill="currentColor" fill-rule="evenodd"/>
+</svg>

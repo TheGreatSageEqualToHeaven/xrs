@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_chart_line.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Analytics line chart">
+<path d="M5 14H8.414L12.197 10.217L16.276 12.256L20.781 6.625L19.219 5.375L15.724 9.744L11.803 7.783L7.586 12H5V3H3V21H21V19H5V14Z" fill="currentColor"/>
+</svg>

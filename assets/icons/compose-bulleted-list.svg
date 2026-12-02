@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_bulleted_list.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Bulleted list">
+<path d="M5.5 13.5C3.6 13.5 2 15.1 2 17C2 18.9 3.6 20.5 5.5 20.5C7.4 20.5 9 18.9 9 17C9 15.1 7.4 13.5 5.5 13.5ZM5.5 18.7C4.5 18.7 3.7 17.9 3.7 16.9C3.7 15.9 4.5 15.1 5.5 15.1C6.5 15.1 7.3 15.9 7.3 16.9C7.3 17.9 6.5 18.7 5.5 18.7ZM22 8H12V6H22V8ZM5.5 3.5C3.6 3.5 2 5.1 2 7C2 8.9 3.6 10.5 5.5 10.5C7.4 10.5 9 8.9 9 7C9 5.1 7.4 3.5 5.5 3.5ZM5.5 8.7C4.5 8.7 3.7 7.9 3.7 6.9C3.7 5.9 4.5 5.1 5.5 5.1C6.5 5.1 7.3 5.9 7.3 6.9C7.3 7.9 6.5 8.7 5.5 8.7ZM22 18H12V16H22V18Z" fill="currentColor"/>
+</svg>

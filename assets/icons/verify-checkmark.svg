@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_checkmark.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Checkmark">
+<path d="M19.4014 6.32129L9.6416 18.9531L4.09082 14.0918L5.40918 12.5879L9.3584 16.0469L17.8184 5.09863L19.4014 6.32129Z" fill="currentColor"/>
+</svg>

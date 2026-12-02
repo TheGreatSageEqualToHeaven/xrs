@@ -1,0 +1,65 @@
+{
+  "CreateDraftTweet": {
+    "id": "cH9HZWz_EW9gnswvA4ZRiQ",
+    "method": "POST",
+    "body": {
+      "queryId": "cH9HZWz_EW9gnswvA4ZRiQ",
+      "variables": {
+        "post_tweet_request": {
+          "status": "Sample reply",
+          "auto_populate_reply_metadata": true,
+          "exclude_reply_user_ids": [],
+          "media_ids": [
+            "101",
+            "102"
+          ],
+          "thread_tweets": [],
+          "in_reply_to_status_id": "42",
+          "attachment_url": "https://x.com/example/status/7"
+        }
+      }
+    }
+  },
+  "FetchDraftTweets": {
+    "id": "L9RqKWmAWxK6vGtR3Qdsxw",
+    "method": "GET",
+    "variables": {
+      "ascending": false
+    }
+  },
+  "EditDraftTweet": {
+    "id": "JIeXE-I6BZXHfxsgOkyHYQ",
+    "method": "POST",
+    "body": {
+      "queryId": "JIeXE-I6BZXHfxsgOkyHYQ",
+      "variables": {
+        "draft_tweet_id": "draft-1",
+        "post_tweet_request": {
+          "status": "Sample reply",
+          "auto_populate_reply_metadata": true,
+          "exclude_reply_user_ids": [],
+          "media_ids": [
+            "101",
+            "102"
+          ],
+          "thread_tweets": [],
+          "in_reply_to_status_id": "42",
+          "attachment_url": "https://x.com/example/status/7"
+        }
+      }
+    }
+  },
+  "DeleteDraftTweets": {
+    "id": "h0rzaIYc9-v3zTQvx1J8OA",
+    "method": "POST",
+    "body": {
+      "queryId": "h0rzaIYc9-v3zTQvx1J8OA",
+      "variables": {
+        "draft_tweet_ids": [
+          "draft-1",
+          "draft-2"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_trending_stroke.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Trending">
+<path d="M22.001 14H20.001V9.52832L12.6025 16.9268L8.60254 12.9268L2.30957 19.2197L0.894531 17.8057L8.60254 10.0986L12.6025 14.0986L18.7012 8H14.001V6H22.001V14Z" fill="currentColor"/>
+</svg>

@@ -1,0 +1,12 @@
+<!-- Source: res/drawable/ic_vector_heart_burst.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Like burst">
+<path d="M13 21V23.5H11V21H13Z" fill="currentColor"/>
+<path d="M6.33984 19.0703L4.58008 20.8398L3.16016 19.4199L4.92969 17.6602L6.33984 19.0703Z" fill="currentColor"/>
+<path d="M20.8398 19.4199L19.4199 20.8398L17.6602 19.0703L19.0703 17.6602L20.8398 19.4199Z" fill="currentColor"/>
+<path d="M15.207 6.65527C16.5749 6.72413 17.8082 7.51157 18.4297 8.76758C19.0581 10.0377 19.0133 11.6736 18.084 13.3799C17.1614 15.0736 15.3646 16.8564 12.4287 18.5674L12.001 18.8174L11.5732 18.5674C8.6367 16.8565 6.83995 15.0735 5.91699 13.3799C4.98727 11.6737 4.94186 10.0378 5.57031 8.76758C6.19185 7.51146 7.42489 6.72412 8.79297 6.65527C9.90066 6.59953 11.0398 7.01409 12 7.92578C12.9598 7.01366 14.0994 6.59964 15.207 6.65527Z" fill="currentColor"/>
+<path d="M3 11V13H0.5V11H3Z" fill="currentColor"/>
+<path d="M23.5 11V13H21V11H23.5Z" fill="currentColor"/>
+<path d="M6.33984 4.92969L4.92969 6.33984L3.16016 4.58008L4.58008 3.16016L6.33984 4.92969Z" fill="currentColor"/>
+<path d="M20.8398 4.58008L19.0703 6.33984L17.6602 4.92969L19.4199 3.16016L20.8398 4.58008Z" fill="currentColor"/>
+<path d="M13 0.5V3H11V0.5H13Z" fill="currentColor"/>
+</svg>

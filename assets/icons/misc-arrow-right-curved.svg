@@ -1,0 +1,7 @@
+<!-- Source: res/drawable/ic_vector_arrow_right_curved.xml | original fillColor/strokeColor: #71767b | original colors preserved (not tintable) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16.0" height="16.0" viewBox="0 0 16.0 16.0" role="img" aria-label="Curved forward arrow">
+<clipPath id="clip1"><path d="M2,2h12v12h-12z"/></clipPath>
+<g clip-path="url(#clip1)">
+  <path d="M13.753,8L8,2.886V5.757C6.1,5.813 4.704,6.209 3.79,7.19C2.807,8.246 2.5,9.858 2.5,12L3.447,12.224C3.82,11.478 4.071,11.054 4.661,10.76C5.245,10.468 6.205,10.282 8,10.254V13.113L13.753,8Z" fill="#71767b"/>
+</g>
+</svg>

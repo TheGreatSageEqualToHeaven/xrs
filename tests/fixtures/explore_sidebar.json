@@ -1,0 +1,241 @@
+{
+  "data": {
+    "explore_sidebar": {
+      "timeline": {
+        "instructions": [
+          {
+            "type": "TimelineClearCache"
+          },
+          {
+            "direction": "Bottom",
+            "type": "TimelineTerminateTimeline"
+          },
+          {
+            "type": "TimelineAddEntries",
+            "entries": [
+              {
+                "entryId": "sidebar-module",
+                "sortIndex": "1",
+                "content": {
+                  "__typename": "TimelineTimelineModule",
+                  "clientEventInfo": {
+                    "component": "unified_events"
+                  },
+                  "displayType": "Vertical",
+                  "entryType": "TimelineTimelineModule",
+                  "header": {
+                    "displayType": "Classic",
+                    "text": "What’s happening"
+                  },
+                  "footer": {
+                    "displayType": "Classic",
+                    "landingUrl": {
+                      "url": "https://twitter.com/explore/tabs/for-you",
+                      "urlType": "ExternalUrl"
+                    },
+                    "text": "Show more"
+                  },
+                  "items": [
+                    {
+                      "entryId": "trend-0-sample",
+                      "item": {
+                        "clientEventInfo": {
+                          "component": "unified_events",
+                          "element": "trend"
+                        },
+                        "feedbackInfo": {
+                          "clientEventInfo": {
+                            "action": "click",
+                            "component": "trends",
+                            "element": "feedback"
+                          },
+                          "feedbackKeys": [
+                            "-1336659320",
+                            "1628041751",
+                            "15718569",
+                            "-619311538",
+                            "-1457103155",
+                            "2103484841"
+                          ],
+                          "feedbackMetadata": "SAMPLE-METADATA-0"
+                        },
+                        "itemContent": {
+                          "__typename": "TimelineTrend",
+                          "itemType": "TimelineTrend",
+                          "name": "AlphaTrend",
+                          "trend_metadata": {
+                            "domain_context": "Music · Trending",
+                            "url": {
+                              "url": "twitter://search/?query=%23AlphaTrend&src=trend_click",
+                              "urlType": "DeepLink"
+                            }
+                          },
+                          "trend_url": {
+                            "url": "twitter://search/?query=%23AlphaTrend&src=trend_click",
+                            "urlType": "DeepLink"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "entryId": "trend-1-sample",
+                      "item": {
+                        "clientEventInfo": {
+                          "component": "unified_events",
+                          "element": "trend"
+                        },
+                        "feedbackInfo": {
+                          "clientEventInfo": {
+                            "action": "click",
+                            "component": "trends",
+                            "element": "feedback"
+                          },
+                          "feedbackKeys": [
+                            "-1336659320",
+                            "1628041751",
+                            "15718569",
+                            "-619311538",
+                            "-1457103155",
+                            "2103484841"
+                          ],
+                          "feedbackMetadata": "SAMPLE-METADATA-1"
+                        },
+                        "itemContent": {
+                          "__typename": "TimelineTrend",
+                          "itemType": "TimelineTrend",
+                          "name": "#BetaTag",
+                          "trend_metadata": {
+                            "domain_context": "Sports · Trending",
+                            "url": {
+                              "url": "twitter://search/?query=%23BetaTag&src=trend_click",
+                              "urlType": "DeepLink"
+                            }
+                          },
+                          "trend_url": {
+                            "url": "twitter://search/?query=%23BetaTag&src=trend_click",
+                            "urlType": "DeepLink"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "entryId": "trend-2-sample",
+                      "item": {
+                        "clientEventInfo": {
+                          "component": "unified_events",
+                          "element": "trend"
+                        },
+                        "feedbackInfo": {
+                          "clientEventInfo": {
+                            "action": "click",
+                            "component": "trends",
+                            "element": "feedback"
+                          },
+                          "feedbackKeys": [
+                            "-1336659320",
+                            "1628041751",
+                            "15718569",
+                            "-619311538",
+                            "-1457103155",
+                            "2103484841"
+                          ],
+                          "feedbackMetadata": "SAMPLE-METADATA-2"
+                        },
+                        "itemContent": {
+                          "__typename": "TimelineTrend",
+                          "itemType": "TimelineTrend",
+                          "name": "Gamma City",
+                          "trend_metadata": {
+                            "domain_context": "Trending in Germany",
+                            "url": {
+                              "url": "twitter://search/?query=Gamma+City&src=trend_click",
+                              "urlType": "DeepLink"
+                            }
+                          },
+                          "trend_url": {
+                            "url": "twitter://search/?query=Gamma+City&src=trend_click",
+                            "urlType": "DeepLink"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "responseObjects": {
+          "feedbackActions": [
+            {
+              "key": "-619311538",
+              "value": {
+                "confirmation": "Thanks. Refresh this page to update these trends.",
+                "confirmationDisplayType": "Inline",
+                "feedbackType": "SeeFewer",
+                "feedbackUrl": "/2/guide/insert_feedback/trend_not_interested_in_this_feedback_key.json",
+                "hasUndoAction": false,
+                "prompt": "Not interested in this"
+              }
+            },
+            {
+              "key": "15718569",
+              "value": {
+                "confirmation": "Thanks. Refresh this page to update these trends.",
+                "confirmationDisplayType": "Inline",
+                "feedbackType": "SeeFewer",
+                "feedbackUrl": "/2/guide/insert_feedback/trend_abusive_feedback_key.json",
+                "hasUndoAction": false,
+                "prompt": "This trend is abusive or harmful"
+              }
+            },
+            {
+              "key": "-1457103155",
+              "value": {
+                "confirmation": "Thanks. Refresh this page to update these trends.",
+                "confirmationDisplayType": "Inline",
+                "feedbackType": "SeeFewer",
+                "feedbackUrl": "/2/guide/insert_feedback/trend_duplicate_feedback_key.json",
+                "hasUndoAction": false,
+                "prompt": "This trend is a duplicate"
+              }
+            },
+            {
+              "key": "-1336659320",
+              "value": {
+                "confirmation": "Thanks. Refresh this page to update these trends.",
+                "confirmationDisplayType": "BottomSheet",
+                "feedbackType": "SeeFewer",
+                "feedbackUrl": "/2/guide/insert_feedback/trend_irrelevant_content_feedback_key.json",
+                "hasUndoAction": false,
+                "prompt": "The associated content is not relevant"
+              }
+            },
+            {
+              "key": "1628041751",
+              "value": {
+                "confirmation": "Thanks. Refresh this page to update these trends.",
+                "confirmationDisplayType": "Inline",
+                "feedbackType": "SeeFewer",
+                "feedbackUrl": "/2/guide/insert_feedback/trend_spam_feedback_key.json",
+                "hasUndoAction": false,
+                "prompt": "This trend is spam"
+              }
+            },
+            {
+              "key": "2103484841",
+              "value": {
+                "confirmation": "Thanks. Refresh this page to update these trends.",
+                "confirmationDisplayType": "BottomSheet",
+                "feedbackType": "SeeFewer",
+                "feedbackUrl": "/2/guide/insert_feedback/trend_abusive_or_harmful_feedback_key.json",
+                "hasUndoAction": false,
+                "prompt": "This trend is harmful or spammy"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

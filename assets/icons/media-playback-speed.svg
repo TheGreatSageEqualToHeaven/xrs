@@ -1,0 +1,9 @@
+<!-- Source: res/drawable/ic_vector_media_playback_speed.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Playback speed">
+<path d="M7.0957 18.3174C8.20222 19.1776 9.53926 19.7533 11 19.9355V21.9492C8.98856 21.7495 7.15255 20.9548 5.6709 19.7422L7.0957 18.3174Z" fill="currentColor"/>
+<path d="M13 2.0498C18.0533 2.55155 22 6.81467 22 12C22 17.1853 18.0533 21.4474 13 21.9492V19.9355C16.9462 19.4433 20 16.0795 20 12C20 7.92045 16.9462 4.55566 13 4.06348V2.0498Z" fill="currentColor"/>
+<path d="M4.06445 13C4.2466 14.4603 4.82186 15.797 5.68164 16.9033L4.25684 18.3281C3.04464 16.8466 2.24948 15.011 2.0498 13H4.06445Z" fill="currentColor"/>
+<path d="M16.5 12L9.5 16.4541V7.5459L16.5 12Z" fill="currentColor"/>
+<path d="M5.68164 7.09473C4.82134 8.20127 4.24667 9.5392 4.06445 11H2.0498C2.2495 8.98874 3.04438 7.15249 4.25684 5.6709L5.68164 7.09473Z" fill="currentColor"/>
+<path d="M11 4.06348C9.53963 4.24562 8.20206 4.8208 7.0957 5.68066L5.6709 4.25684C7.15249 3.04438 8.98874 2.2495 11 2.0498V4.06348Z" fill="currentColor"/>
+</svg>

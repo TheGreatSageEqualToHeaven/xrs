@@ -1,0 +1,97 @@
+{
+  "conversation_timeline": {
+    "status": "HAS_MORE",
+    "min_entry_id": "1700000000001",
+    "max_entry_id": "1700000000003",
+    "users": {
+      "101": {
+        "id": 101,
+        "id_str": "101",
+        "name": "Ada",
+        "screen_name": "ada",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/101/ada_normal.jpg",
+        "verified": false,
+        "is_blue_verified": true,
+        "protected": false
+      },
+      "900": {
+        "id": 900,
+        "id_str": "900",
+        "name": "Me",
+        "screen_name": "me",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/900/me_normal.jpg",
+        "verified": false,
+        "is_blue_verified": false,
+        "protected": false
+      }
+    },
+    "conversations": {
+      "7001-101-900": {
+        "conversation_id": "7001-101-900",
+        "type": "ONE_TO_ONE",
+        "sort_event_id": "1700000000003",
+        "sort_timestamp": "2026-11-29T10:02:00.000Z",
+        "participants": [
+          { "user_id": "101", "last_read_event_id": "1700000000002" },
+          { "user_id": "900", "last_read_event_id": "1700000000002" }
+        ],
+        "notifications_disabled": false,
+        "last_read_event_id": "1700000000002",
+        "read_only": false,
+        "trusted": true,
+        "low_quality": false,
+        "muted": false
+      }
+    },
+    "entries": [
+      {
+        "message": {
+          "id": "1700000000003",
+          "time": "1795946520000",
+          "request_id": "request-3",
+          "conversation_id": "7001-101-900",
+          "message_data": {
+            "id": "1700000000003",
+            "time": "2026-11-29T10:02:00.000Z",
+            "recipient_id": "900",
+            "sender_id": "900",
+            "text": "Thanks, that helps.",
+            "edit_count": 0
+          }
+        }
+      },
+      {
+        "message": {
+          "id": "1700000000002",
+          "time": "1795946460000",
+          "request_id": "request-2",
+          "conversation_id": "7001-101-900",
+          "message_data": {
+            "id": "1700000000002",
+            "time": "2026-11-29T10:01:00.000Z",
+            "recipient_id": "101",
+            "sender_id": "101",
+            "text": "The build is green again.",
+            "edit_count": 0
+          }
+        }
+      },
+      {
+        "message": {
+          "id": "1700000000001",
+          "time": "1795946400000",
+          "request_id": "request-1",
+          "conversation_id": "7001-101-900",
+          "message_data": {
+            "id": "1700000000001",
+            "time": "2026-11-29T10:00:00.000Z",
+            "recipient_id": "900",
+            "sender_id": "101",
+            "text": "Morning!",
+            "edit_count": 0
+          }
+        }
+      }
+    ]
+  }
+}

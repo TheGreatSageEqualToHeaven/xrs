@@ -1,0 +1,90 @@
+{
+  "conversation_timeline": {
+    "id": "9001-101-102-900",
+    "status": "AT_END",
+    "max_entry_id": "1700000000003",
+    "users": {
+      "101": {
+        "id_str": "101",
+        "name": "Ada",
+        "screen_name": "ada",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/101/ada_normal.jpg"
+      },
+      "102": {
+        "id_str": "102",
+        "name": "Bob",
+        "screen_name": "bob",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/102/bob_normal.jpg"
+      },
+      "900": {
+        "id_str": "900",
+        "name": "Me",
+        "screen_name": "me",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/900/me_normal.jpg"
+      }
+    },
+    "conversations": {
+      "9001-101-102-900": {
+        "conversation_id": "9001-101-102-900",
+        "type": "GROUP_DM",
+        "participants": [
+          { "user_id": "101" },
+          { "user_id": "102" },
+          { "user_id": "900" }
+        ]
+      }
+    },
+    "entries": [
+      {
+        "message": {
+          "id": "1700000000003",
+          "conversation_id": "9001-101-102-900",
+          "time": "2026-11-29T10:02:00.000Z",
+          "message_data": {
+            "sender_id": "102",
+            "text": "",
+            "attachment": { "sticker": { "id": "sticker-1" } }
+          }
+        }
+      },
+      {
+        "message": {
+          "id": "1700000000002",
+          "conversation_id": "9001-101-102-900",
+          "time": "2026-11-29T10:01:00.000Z",
+          "message_data": {
+            "sender_id": "101",
+            "text": "Read this",
+            "attachment": {
+              "card": {
+                "title": "A link",
+                "url": "https://example.test/a",
+                "domain": "example.test"
+              }
+            }
+          }
+        }
+      },
+      {
+        "message": {
+          "id": "1700000000001",
+          "conversation_id": "9001-101-102-900",
+          "time": "2026-11-29T10:00:00.000Z",
+          "message_data": {
+            "sender_id": "101",
+            "text": "",
+            "attachment": {
+              "photo": {
+                "media": {
+                  "type": "photo",
+                  "media_url_https": "https://pbs.twimg.com/media/photo.jpg",
+                  "sizes": { "large": { "w": 1200, "h": 800 } }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

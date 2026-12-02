@@ -1,0 +1,6 @@
+{
+  "type": "photo",
+  "media_url_https": "https://example.com/fixture-photo.png",
+  "ext_alt_text": "A paved road leads into a mountain valley. Dark slopes frame the low clouds.",
+  "sizes": {"large": {"w": 1200, "h": 800}}
+}

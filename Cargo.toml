@@ -1,0 +1,171 @@
+[workspace]
+
+[package]
+name = "xrs"
+version = "1.0.0"
+edition = "2024"
+description = "A native X/Twitter desktop client built with Rust and GPUI"
+license = "MIT"
+rust-version = "1.95"
+
+[features]
+# Honour the XRS_* screenshot/test aids in a release build. Off by default: a
+# shipped build reads none of them (see src/dev_aid.rs).
+dev-aids = []
+
+[dependencies]
+gpui = { package = "gpui-pre", version = "=0.3.14" }
+gpui_platform = { package = "gpui-pre-platform", version = "=0.3.14" }
+gpui_reqwest_client = { package = "gpui-pre-reqwest-client", version = "=0.3.14" }
+anyhow = "1"
+thiserror = "2"
+base64 = "0.22"
+regex = "1"
+sha2 = "0.10"
+chrono = { version = "0.4", default-features = false, features = ["std", "clock"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.13.5", default-features = false, features = ["blocking", "json", "cookies", "rustls", "gzip", "query", "form", "multipart"] }
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros", "time", "sync"] }
+# Only the formats the client decodes: the icon, clipboard bitmaps, picked
+# photos and GIFs. Every other decoder in the crate is left out of the binary.
+image = { version = "0.25", default-features = false, features = [
+    "bmp",
+    "gif",
+    "ico",
+    "jpeg",
+    "png",
+    "webp",
+] }
+futures = "0.3"
+smallvec = "1"
+# Login helper (src/bin/xrs-login.rs): native window + WebView2.
+tao = "0.38"
+wry = "0.58"
+# The web window needs WebView2 events wry does not surface (navigation
+# finished with an error, a download starting). Same version wry links.
+webview2-com = "0.39"
+# Credential storage: Windows Credential Manager + DPAPI fallback.
+keyring = "4.2"
+# Win32_UI_WindowsAndMessaging: SystemParametersInfoW reads the Windows
+# "Show animations" accessibility switch (see src/prefs.rs).
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_Security_Cryptography",
+    "Win32_System_DataExchange",
+    "Win32_System_JobObjects",
+    "Win32_System_Registry",
+    "Win32_System_Threading",
+    "Win32_UI_HiDpi",
+    "Win32_UI_WindowsAndMessaging",
+] }
+# Windows' share sheet (src/share.rs): WinRT DataTransferManager reached
+# through IDataTransferManagerInterop from the window's HWND.
+windows = { version = "0.62.2", features = [
+    "ApplicationModel_DataTransfer",
+    "Data_Xml_Dom",
+    "Foundation",
+    "Win32_Foundation",
+    "Win32_System_Com",
+    "Win32_System_DataExchange",
+    "Win32_System_WinRT",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+    "UI_Notifications",
+] }
+# Reads the native window handle for the single-instance marker.
+raw-window-handle = "0.6"
+# Logging and typed errors (style policy, see docs/STYLE.md).
+log = "0.4"
+env_logger = { version = "0.11", default-features = false, features = ["auto-color", "humantime"] }
+parking_lot = "0.12"
+libloading = "0.8"
+unicode-segmentation = "1"
+idna = "1"
+ttf-parser = "0.25"
+icu_normalizer = { version = "2", default-features = false, features = ["compiled_data"] }
+
+[build-dependencies]
+# Embeds assets/app/xrs.rc (icon + version block) into the binaries. Manifest
+# embedding stays off: gpui-pre already emits the application manifest.
+embed-resource = "3.0"
+# Verifies vendor/mpv/libmpv-2.dll against scripts/libmpv.sha256 before the
+# build copies it beside the binary.
+sha2 = "0.10"
+
+[dev-dependencies]
+# Feeds raw `http::Response` values to the api response-reader tests;
+# reqwest's blocking Response converts from one without touching the network.
+http = "1"
+
+[profile.dev.package."*"]
+opt-level = 2
+
+# gpui-pre-windows requests the D3D11 debug layer under debug_assertions; that
+# layer needs the optional Windows "Graphics Tools" feature, and without it every
+# device creation fails (0x887A002D). Disable assertions for that crate only.
+[profile.dev.package.gpui-pre-windows]
+debug-assertions = false
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+
+# ---------------------------------------------------------------------------
+# Lint policy. See docs/STYLE.md. CI gate: scripts\check.cmd (-D warnings).
+# Silence a lint locally only with #[expect(lint, reason = "...")].
+# ---------------------------------------------------------------------------
+[lints.rust]
+unsafe_code = "deny"
+unsafe_op_in_unsafe_fn = "deny"
+rust_2018_idioms = { level = "warn", priority = -1 }
+unused_lifetimes = "warn"
+unused_qualifications = "warn"
+unused_import_braces = "warn"
+trivial_numeric_casts = "warn"
+let_underscore_drop = "warn"
+missing_debug_implementations = "allow"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+
+# Pedantic lints that fight GPUI's builder/closure style.
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+needless_pass_by_value = "allow"
+return_self_not_must_use = "allow"
+items_after_statements = "allow"
+similar_names = "allow"
+cast_precision_loss = "allow"
+# Colours are written as 0xRRGGBBAA to match the stylesheet; separators hurt readability.
+unreadable_literal = "allow"
+
+# Restriction lints we opt into.
+allow_attributes = "warn"
+allow_attributes_without_reason = "warn"
+unwrap_used = "warn"
+expect_used = "warn"
+panic = "warn"
+todo = "warn"
+unimplemented = "warn"
+dbg_macro = "warn"
+print_stdout = "warn"
+print_stderr = "warn"
+undocumented_unsafe_blocks = "warn"
+clone_on_ref_ptr = "warn"
+str_to_string = "warn"
+implicit_clone = "warn"
+rc_buffer = "warn"
+rest_pat_in_fully_bound_structs = "warn"
+same_name_method = "warn"
+if_then_some_else_none = "warn"
+lossy_float_literal = "warn"
+mixed_read_write_in_expression = "warn"
+excessive_nesting = "warn"
+semicolon_if_nothing_returned = "warn"
+wildcard_imports = "warn"

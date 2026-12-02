@@ -1,0 +1,234 @@
+{
+  "data": {
+    "explore_page": {
+      "body": {
+        "initialTimeline": {
+          "id": "for_you",
+          "labelText": "Explore",
+          "timeline": {
+            "timeline": {
+              "instructions": [
+                {
+                  "type": "TimelineClearCache"
+                },
+                {
+                  "type": "TimelineAddEntries",
+                  "entries": [
+                    {
+                      "entryId": "stories-1",
+                      "content": {
+                        "__typename": "TimelineTimelineModule",
+                        "entryType": "TimelineTimelineModule",
+                        "displayType": "Vertical",
+                        "clientEventInfo": {
+                          "component": "stories"
+                        },
+                        "header": {
+                          "displayType": "Classic",
+                          "sticky": false,
+                          "text": "Today's News"
+                        },
+                        "items": [
+                          {
+                            "entryId": "stories-1-trend-11",
+                            "item": {
+                              "itemContent": {
+                                "__typename": "TimelineTrend",
+                                "itemType": "TimelineTrend",
+                                "is_ai_trend": true,
+                                "name": "Sample story with artwork",
+                                "social_context": {
+                                  "contextType": "Facepile",
+                                  "text": "2 hours ago · Other · 1.2K posts",
+                                  "contextImageUrls": [
+                                    "https://example.test/faces/one.jpg",
+                                    "https://example.test/faces/two.jpg"
+                                  ]
+                                },
+                                "thumbnail_image": {
+                                  "original_img_url": "https://example.test/thumbs/one.jpg",
+                                  "original_img_width": 1200,
+                                  "original_img_height": 675
+                                },
+                                "trend_url": {
+                                  "url": "twitter://trending/11",
+                                  "urlType": "DeepLink"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "entryId": "stories-1-trend-12",
+                            "item": {
+                              "itemContent": {
+                                "__typename": "TimelineTrend",
+                                "itemType": "TimelineTrend",
+                                "is_ai_trend": true,
+                                "name": "Sample story without artwork",
+                                "social_context": {
+                                  "contextType": "Facepile",
+                                  "text": "Trending now · Other · 240 posts",
+                                  "contextImageUrls": [
+                                    "https://example.test/faces/three.jpg"
+                                  ]
+                                },
+                                "trend_metadata": {
+                                  "url": {
+                                    "url": "twitter://trending/12",
+                                    "urlType": "DeepLink"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "entryId": "trend-#Sample",
+                      "content": {
+                        "entryType": "TimelineTimelineItem",
+                        "itemContent": {
+                          "__typename": "TimelineTrend",
+                          "itemType": "TimelineTrend",
+                          "name": "#Sample",
+                          "trend_metadata": {
+                            "domain_context": "Politics · Trending"
+                          },
+                          "trend_url": {
+                            "url": "twitter://search/?query=%23Sample&src=trend_click",
+                            "urlType": "DeepLink"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "entryId": "who-to-follow-1",
+                      "content": {
+                        "__typename": "TimelineTimelineModule",
+                        "entryType": "TimelineTimelineModule",
+                        "displayType": "Vertical",
+                        "clientEventInfo": {
+                          "component": "suggest_who_to_follow"
+                        },
+                        "header": {
+                          "displayType": "Classic",
+                          "sticky": false,
+                          "text": "Who to follow"
+                        },
+                        "footer": {
+                          "displayType": "Classic",
+                          "text": "Show more",
+                          "landingUrl": {
+                            "url": "twitter://connect_people",
+                            "urlType": "DeepLink"
+                          }
+                        },
+                        "items": [
+                          {
+                            "entryId": "who-to-follow-1-user-7",
+                            "item": {
+                              "itemContent": {
+                                "__typename": "TimelineUser",
+                                "itemType": "TimelineUser",
+                                "user_results": {
+                                  "result": {
+                                    "__typename": "User",
+                                    "rest_id": "7",
+                                    "core": {
+                                      "name": "Sample account",
+                                      "screen_name": "sample"
+                                    },
+                                    "is_blue_verified": true
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "entryId": "tweets-1",
+                      "content": {
+                        "__typename": "TimelineTimelineModule",
+                        "entryType": "TimelineTimelineModule",
+                        "displayType": "Vertical",
+                        "clientEventInfo": {
+                          "component": "tweets_for_you"
+                        },
+                        "header": {
+                          "displayType": "Classic",
+                          "text": "Posts For You"
+                        },
+                        "items": [
+                          {
+                            "entryId": "tweets-1-tweet-21",
+                            "item": {
+                              "itemContent": {
+                                "__typename": "TimelineTweet",
+                                "itemType": "TimelineTweet",
+                                "tweetDisplayType": "Tweet",
+                                "tweet_results": {
+                                  "result": {
+                                    "__typename": "Tweet",
+                                    "rest_id": "21",
+                                    "core": {
+                                      "user_results": {
+                                        "result": {
+                                          "__typename": "User",
+                                          "rest_id": "5",
+                                          "core": {
+                                            "name": "Sample author",
+                                            "screen_name": "sampleauthor"
+                                          }
+                                        }
+                                      }
+                                    },
+                                    "legacy": {
+                                      "full_text": "A post on the Explore page",
+                                      "favorite_count": 9,
+                                      "created_at": "Mon Nov 30 10:00:00 +0000 2026"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "entryId": "frame-Sports",
+                      "content": {
+                        "entryType": "TimelineTimelineItem",
+                        "clientEventInfo": {
+                          "component": "TrendingJetfuelAllSportsCarousel"
+                        },
+                        "itemContent": {
+                          "__typename": "TimelineFrame",
+                          "itemType": "TimelineFrame",
+                          "height": 156,
+                          "payload": "AAAA"
+                        }
+                      }
+                    },
+                    {
+                      "entryId": "cursor-bottom-9",
+                      "content": {
+                        "__typename": "TimelineTimelineCursor",
+                        "entryType": "TimelineTimelineCursor",
+                        "cursorType": "Bottom",
+                        "value": "CURSOR-BOTTOM"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

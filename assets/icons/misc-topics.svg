@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_topics.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Topics">
+<path d="M12 1.75C17.1351 1.75 21.3467 5.97842 21.25 11.5176C21.1927 14.7992 19.8116 17.5275 18.0283 19.4902C16.2652 21.4307 14.033 22.7034 12.1494 22.9883L11 23.1631V20.1963C6.3617 19.6977 2.75 15.7708 2.75 11C2.75 5.89137 6.89137 1.75 12 1.75ZM8.5 12V14H13V12H8.5ZM8.5 10H15.5V8H8.5V10Z" fill="currentColor" fill-rule="evenodd"/>
+</svg>

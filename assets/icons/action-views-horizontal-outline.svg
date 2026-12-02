@@ -1,0 +1,8 @@
+<!-- Source: res/drawable/ic_vector_bar_chart_horizontal_stroke.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Views (horizontal outline)">
+<path d="M6 13C8.20901 13 9.99979 14.791 10 17C9.9998 19.209 8.20902 21 6 21C3.79116 20.9998 2.0002 19.2088 2 17C2.00021 14.7912 3.79117 13.0002 6 13ZM6 14.8008C4.78528 14.801 3.80099 15.7853 3.80078 17C3.80098 18.2147 4.78527 19.2 6 19.2002C7.2149 19.2002 8.2 18.2149 8.2002 17C8.19998 15.7852 7.2149 14.8008 6 14.8008Z" fill="currentColor" fill-rule="evenodd"/>
+<path d="M22 18H12V16H22V18Z" fill="currentColor"/>
+<path d="M6 5.7002C6.71797 5.7002 7.2998 6.28204 7.2998 7C7.2998 7.71797 6.71797 8.2998 6 8.2998C5.28212 8.2997 4.7002 7.71791 4.7002 7C4.7002 6.2821 5.28212 5.7003 6 5.7002Z" fill="currentColor"/>
+<path d="M6 3C8.20901 3 9.99979 4.79104 10 7C9.9998 9.20897 8.20902 11 6 11C3.79116 10.9998 2.0002 9.20884 2 7C2.00021 4.79117 3.79117 3.00021 6 3ZM6 4.80078C4.78528 4.80099 3.80099 5.78528 3.80078 7C3.80098 8.21473 4.78527 9.19998 6 9.2002C7.2149 9.2002 8.2 8.21486 8.2002 7C8.19998 5.78515 7.2149 4.80078 6 4.80078Z" fill="currentColor" fill-rule="evenodd"/>
+<path d="M22 8H12V6H22V8Z" fill="currentColor"/>
+</svg>

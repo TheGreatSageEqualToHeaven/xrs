@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_rewind.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Rewind">
+<path d="M18.7724 6.21763C19.747 5.62031 20.9997 6.32173 21 7.4647V16.1366C21 17.2797 19.7471 17.981 18.7724 17.3836L12 13.2323V16.1366C12 17.2797 10.7471 17.981 9.77245 17.3836L2.69823 13.0477C1.76736 12.4769 1.76716 11.1242 2.69823 10.5536L9.77245 6.21763C10.747 5.62031 11.9997 6.32173 12 7.4647V10.368L18.7724 6.21763Z" fill="currentColor"/>
+</svg>

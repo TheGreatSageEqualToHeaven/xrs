@@ -1,0 +1,131 @@
+{
+  "data": {
+    "connect_tab_timeline": {
+      "timeline": {
+        "instructions": [
+          {
+            "type": "TimelineAddEntries",
+            "entries": [
+              {
+                "entryId": "cursor-top-1",
+                "content": {
+                  "entryType": "TimelineTimelineCursor",
+                  "value": "TOP",
+                  "cursorType": "Top"
+                }
+              },
+              {
+                "entryId": "user-1001",
+                "content": {
+                  "entryType": "TimelineTimelineItem",
+                  "itemContent": {
+                    "itemType": "TimelineUser",
+                    "user_results": {
+                      "result": {
+                        "__typename": "User",
+                        "rest_id": "1001",
+                        "core": {
+                          "name": "Ada Lovelace",
+                          "screen_name": "ada"
+                        },
+                        "avatar": {
+                          "image_url": "https://img.test/ada_normal.jpg"
+                        },
+                        "is_blue_verified": true,
+                        "legacy": {
+                          "description": "Math",
+                          "followers_count": 1200
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "entryId": "module-users-1",
+                "content": {
+                  "entryType": "TimelineTimelineModule",
+                  "items": [
+                    {
+                      "item": {
+                        "itemId": "user-1002",
+                        "itemContent": {
+                          "itemType": "TimelineUser",
+                          "user_results": {
+                            "result": {
+                              "rest_id": "1002",
+                              "core": {
+                                "name": "Grace Hopper",
+                                "screen_name": "grace"
+                              },
+                              "legacy": {
+                                "description": "Compilers",
+                                "followers_count": 3400
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "item": {
+                        "itemId": "user-1001",
+                        "itemContent": {
+                          "itemType": "TimelineUser",
+                          "user_results": {
+                            "result": {
+                              "rest_id": "1001",
+                              "core": {
+                                "name": "Ada Lovelace",
+                                "screen_name": "ada"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "item": {
+                        "itemId": "tweet-9",
+                        "itemContent": {
+                          "itemType": "TimelineTweet",
+                          "tweet_results": {
+                            "result": {
+                              "rest_id": "9",
+                              "legacy": {
+                                "full_text": "not a suggestion"
+                              },
+                              "core": {
+                                "user_results": {
+                                  "result": {
+                                    "rest_id": "9999",
+                                    "core": {
+                                      "name": "Poster",
+                                      "screen_name": "poster"
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "entryId": "cursor-bottom-1",
+                "content": {
+                  "entryType": "TimelineTimelineCursor",
+                  "value": "BOTTOM",
+                  "cursorType": "Bottom"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

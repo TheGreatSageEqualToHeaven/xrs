@@ -1,0 +1,5 @@
+<!-- Source: res/drawable/ic_vector_location_current.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Current location">
+<path d="M12 9C13.6569 9 15 10.3431 15 12C15 13.6569 13.6569 15 12 15C10.3431 15 9 13.6569 9 12C9 10.3431 10.3431 9 12 9Z" fill="currentColor"/>
+<path d="M13 3.05664C17.1715 3.51786 20.4821 6.82853 20.9434 11H23V13H20.9434C20.4821 17.1714 17.1714 20.4811 13 20.9424V23H11V20.9424C6.82858 20.4811 3.51786 17.1714 3.05664 13H1V11H3.05664C3.51786 6.82853 6.82853 3.51786 11 3.05664V1H13V3.05664ZM12 5C8.13401 5 5 8.13401 5 12C5 15.866 8.13401 19 12 19C15.866 19 19 15.866 19 12C19 8.13401 15.866 5 12 5Z" fill="currentColor" fill-rule="evenodd"/>
+</svg>

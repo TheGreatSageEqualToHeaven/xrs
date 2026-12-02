@@ -1,0 +1,24 @@
+{
+  "data": {
+    "get_member_results": {
+      "__typename": "XChatMemberResults",
+      "results": [
+        {
+          "__typename": "XChatMemberResult",
+          "id": "1000000000000000002",
+          "status": "Found",
+          "member_results": {
+            "__typename": "User",
+            "rest_id": "1000000000000000002"
+          }
+        },
+        {
+          "__typename": "XChatMemberResult",
+          "id": "1000000000000000003",
+          "status": "NotFound",
+          "member_results": null
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "data": {
+    "create_tweet": {
+      "tweet_results": {
+        "result": {
+          "rest_id": "9000000000000000002",
+          "core": {
+            "user_results": {
+              "result": {
+                "core": {
+                  "name": "Sample Author",
+                  "screen_name": "sampleauthor"
+                }
+              }
+            }
+          },
+          "legacy": {
+            "full_text": "test",
+            "created_at": "Mon Nov 30 14:43:31 +0000 2026",
+            "is_quote_status": true,
+            "quoted_status_id_str": "9000000000000000001",
+            "quoted_status_permalink": {
+              "expanded": "https://twitter.com/sampleposter/status/9000000000000000001",
+              "display": "x.com/sampleposter/status…",
+              "url": "https://t.co/sample"
+            }
+          },
+          "quoted_status_result": {
+            "result": {
+              "rest_id": "9000000000000000001",
+              "core": {
+                "user_results": {
+                  "result": {
+                    "core": {
+                      "name": "Sample Poster",
+                      "screen_name": "sampleposter"
+                    }
+                  }
+                }
+              },
+              "legacy": {
+                "full_text": "the quoted post"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

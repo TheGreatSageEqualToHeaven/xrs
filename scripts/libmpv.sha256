@@ -1,0 +1,5 @@
+# SHA-256 of the inline-video runtime vendor/mpv/libmpv-2.dll.
+# The DLL is gitignored, so this pin is how build.rs and scripts\package.ps1
+# know the copy is the reviewed build. scripts\pin-mpv.ps1 rewrites it after a
+# deliberate replacement; never edit the hash by hand to match an unknown file.
+88504ee5560942a955405e99dfb5971368e4cf851321f36565bf2a667271db1b  vendor/mpv/libmpv-2.dll

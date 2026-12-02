@@ -1,0 +1,6 @@
+<!-- Source: res/drawable/ic_vector_notification_bell_dot.xml | original fillColor/strokeColor: #00000000, #ffffff | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Notification bell with unread dot">
+<path d="M18,11.5V13L20,16V17H4V16L6,13V9C6,5.686 8.686,3 12,3" fill="none" stroke="currentColor" stroke-width="2.0"/>
+<path d="M8.031,17.5C8.277,19.473 9.96,21 12,21C14.04,21 15.723,19.473 15.969,17.5" fill="none" stroke="currentColor" stroke-width="2.0" stroke-linecap="square"/>
+<path d="M17.75,5.25m-2.75,0a2.75,2.75 0,1 1,5.5 0a2.75,2.75 0,1 1,-5.5 0" fill="none" stroke="currentColor" stroke-width="2.0"/>
+</svg>

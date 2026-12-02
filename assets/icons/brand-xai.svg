@@ -1,0 +1,7 @@
+<!-- Source: res/drawable/ic_vector_xai.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="xAI logo">
+<path d="M2.9754 9.06893L12.0296 21.9998H16.054L6.99946 9.06893H2.9754Z" fill="currentColor"/>
+<path d="M6.99609 16.2511L2.9707 22H6.99774L9.00958 19.1269L6.99609 16.2511Z" fill="currentColor"/>
+<path d="M16.9749 2L10.0163 11.938L12.0298 14.8134L21.0019 2H16.9749Z" fill="currentColor"/>
+<path d="M17.7032 8.14858V21.9997H21.002V3.4377L17.7032 8.14858Z" fill="currentColor"/>
+</svg>

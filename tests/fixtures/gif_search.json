@@ -1,0 +1,39 @@
+{
+  "data": {
+    "gif_search_slice": {
+      "items": [
+        {
+          "id": "giphy_sample-only",
+          "alt_text": "Sample wave",
+          "provider": {
+            "id": "giphy",
+            "display_name": "GIPHY"
+          },
+          "full_image": {
+            "url": "https://media3.giphy.com/media/sample-only/giphy.gif",
+            "still_image_url": "https://media3.giphy.com/media/sample-only/original.jpg",
+            "width": 320,
+            "height": 180
+          },
+          "preview_image": {
+            "url": "https://media3.giphy.com/media/sample-only/preview.mp4",
+            "still_image_url": "https://media3.giphy.com/media/sample-only/preview.jpg",
+            "width": 160,
+            "height": 90
+          },
+          "thumbnail_images": [
+            {
+              "url": "https://media3.giphy.com/media/sample-only/small.gif",
+              "still_image_url": "https://media3.giphy.com/media/sample-only/small.jpg",
+              "width": 80,
+              "height": 45
+            }
+          ]
+        }
+      ],
+      "slice_info": {
+        "next_cursor": "sample-cursor"
+      }
+    }
+  }
+}

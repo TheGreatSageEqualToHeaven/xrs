@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_arrow_left.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Arrow left">
+<path d="M12.4141 6L7.41406 11H20V13H7.41406L12.4141 18L11 19.4141L3.58594 12L11 4.58594L12.4141 6Z" fill="currentColor"/>
+</svg>

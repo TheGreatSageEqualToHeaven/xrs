@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_media_expand.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Expand media">
+<path d="M11.457 13.957L6.41406 19H11V21H3V13H5V17.5859L10.043 12.543L11.457 13.957ZM21 11H19V6.41406L13.957 11.457L12.543 10.043L17.5859 5H13V3H21V11Z" fill="currentColor"/>
+</svg>

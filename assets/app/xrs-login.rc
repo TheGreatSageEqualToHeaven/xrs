@@ -1,0 +1,13 @@
+// Windows resources for xrs-login.exe only.
+//
+// The sign-in helper's application manifest: tao creates the window and
+// WebView2 fills it, and without a manifest the process is DPI unaware, so the
+// page renders at the wrong scale on a scaled display. Linked with
+// `rustc-link-arg-bin=xrs-login` from build.rs; xrs.exe keeps the manifest
+// gpui-pre embeds (two manifests fail the link with CVT1100).
+//
+// Paths are relative to the crate root (the working directory of build scripts).
+
+#define RT_MANIFEST 24
+
+1 RT_MANIFEST "assets/app/xrs-login.manifest"

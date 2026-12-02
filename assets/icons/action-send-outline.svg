@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_send.xml | original fillColor/strokeColor: #00000000, #ff000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="33.0" height="33.0" viewBox="0 0 33.0 33.0" role="img" aria-label="Send (outline)">
+<path d="M13.076,14.982L28.25,6.572M12.313,15.039L5.718,8.084C4.912,7.234 5.514,5.833 6.685,5.833H27.252C28.283,5.833 28.924,6.954 28.401,7.843L17.837,25.802C17.241,26.814 15.722,26.617 15.404,25.486L12.63,15.596C12.571,15.388 12.463,15.196 12.313,15.039Z" fill="none" stroke="currentColor" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

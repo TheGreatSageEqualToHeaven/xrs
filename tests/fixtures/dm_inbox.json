@@ -1,0 +1,204 @@
+{
+  "inbox_initial_state": {
+    "users": {
+      "101": {
+        "id": 101,
+        "id_str": "101",
+        "name": "Ada",
+        "screen_name": "ada",
+        "profile_image_url": "http://pbs.twimg.com/profile_images/101/ada_normal.jpg",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/101/ada_normal.jpg",
+        "verified": false,
+        "is_blue_verified": true,
+        "protected": false
+      },
+      "102": {
+        "id": 102,
+        "id_str": "102",
+        "name": "Bob",
+        "screen_name": "bob",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/102/bob_normal.jpg",
+        "verified": false,
+        "is_blue_verified": false,
+        "protected": false
+      },
+      "103": {
+        "id": 103,
+        "id_str": "103",
+        "name": "Dana",
+        "screen_name": "dana",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/103/dana_normal.jpg",
+        "verified": false,
+        "is_blue_verified": false,
+        "protected": false
+      },
+      "900": {
+        "id": 900,
+        "id_str": "900",
+        "name": "Me",
+        "screen_name": "me",
+        "profile_image_url_https": "https://pbs.twimg.com/profile_images/900/me_normal.jpg",
+        "verified": false,
+        "is_blue_verified": false,
+        "protected": false
+      }
+    },
+    "conversations": {
+      "7001-101-900": {
+        "conversation_id": "7001-101-900",
+        "type": "ONE_TO_ONE",
+        "sort_event_id": "1700000000003",
+        "sort_timestamp": "2026-11-29T10:02:00.000Z",
+        "participants": [
+          { "user_id": "101", "last_read_event_id": "1700000000003" },
+          { "user_id": "900", "last_read_event_id": "1700000000003" }
+        ],
+        "notifications_disabled": false,
+        "mention_notifications_disabled": false,
+        "last_read_event_id": "1700000000001",
+        "read_only": false,
+        "trusted": true,
+        "low_quality": false,
+        "muted": false,
+        "status": "HAS_MORE",
+        "min_entry_id": "1700000000001",
+        "max_entry_id": "1700000000003"
+      },
+      "7001-102-101-900": {
+        "conversation_id": "7001-102-101-900",
+        "type": "GROUP_DM",
+        "sort_event_id": "1700000000004",
+        "sort_timestamp": "2026-11-29T10:00:00.000Z",
+        "participants": [
+          { "user_id": "101", "last_read_event_id": "1700000000004" },
+          { "user_id": "102", "last_read_event_id": "1700000000004" },
+          { "user_id": "900", "last_read_event_id": "1700000000004" }
+        ],
+        "notifications_disabled": false,
+        "mention_notifications_disabled": false,
+        "last_read_event_id": "1700000000004",
+        "read_only": false,
+        "trusted": true,
+        "low_quality": false,
+        "muted": false,
+        "status": "AT_END",
+        "min_entry_id": "1700000000004",
+        "max_entry_id": "1700000000004"
+      },
+      "7001-103-900": {
+        "conversation_id": "7001-103-900",
+        "type": "ONE_TO_ONE",
+        "sort_event_id": "1700000000005",
+        "sort_timestamp": "2026-11-29T09:55:00.000Z",
+        "participants": [
+          { "user_id": "103", "last_read_event_id": "1700000000005" },
+          { "user_id": "900", "last_read_event_id": "1700000000005" }
+        ],
+        "notifications_disabled": false,
+        "mention_notifications_disabled": false,
+        "last_read_event_id": "1700000000005",
+        "read_only": false,
+        "trusted": false,
+        "low_quality": false,
+        "muted": false,
+        "status": "AT_END",
+        "min_entry_id": "1700000000005",
+        "max_entry_id": "1700000000005"
+      }
+    },
+    "entries": [
+      {
+        "message": {
+          "id": "1700000000003",
+          "time": "1795946520000",
+          "affects_sort": true,
+          "request_id": "request-3",
+          "conversation_id": "7001-101-900",
+          "message_data": {
+            "id": "1700000000003",
+            "time": "2026-11-29T10:02:00.000Z",
+            "recipient_id": "900",
+            "sender_id": "101",
+            "text": "Thanks, that helps.",
+            "edit_count": 0,
+            "entities": {}
+          }
+        }
+      },
+      {
+        "message": {
+          "id": "1700000000002",
+          "time": "1795946460000",
+          "affects_sort": true,
+          "request_id": "request-2",
+          "conversation_id": "7001-101-900",
+          "message_data": {
+            "id": "1700000000002",
+            "time": "2026-11-29T10:01:00.000Z",
+            "recipient_id": "101",
+            "sender_id": "900",
+            "text": "The build is green again.",
+            "edit_count": 0,
+            "entities": {
+              "hashtags": [],
+              "symbols": [],
+              "user_mentions": [],
+              "urls": [
+                {
+                  "url": "https://t.co/abc",
+                  "expanded_url": "https://example.com/build",
+                  "display_url": "example.com/build",
+                  "indices": [0, 0]
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "message": {
+          "id": "1700000000005",
+          "time": "1795946100000",
+          "affects_sort": true,
+          "request_id": "request-5",
+          "conversation_id": "7001-103-900",
+          "message_data": {
+            "id": "1700000000005",
+            "time": "2026-11-29T09:55:00.000Z",
+            "recipient_id": "900",
+            "sender_id": "103",
+            "text": "Hi, is this the rust meetup account?",
+            "edit_count": 0,
+            "entities": {}
+          }
+        }
+      },
+      {
+        "message": {
+          "id": "1700000000004",
+          "time": "1795946400000",
+          "affects_sort": true,
+          "request_id": "request-4",
+          "conversation_id": "7001-102-101-900",
+          "message_data": {
+            "id": "1700000000004",
+            "time": "2026-11-29T10:00:00.000Z",
+            "recipient_id": "900",
+            "sender_id": "102",
+            "text": "Joining the release call.",
+            "edit_count": 0,
+            "entities": {}
+          }
+        }
+      }
+    ],
+    "last_seen_event_id": "1700000000003",
+    "trusted_last_seen_event_id": "1700000000003",
+    "untrusted_last_seen_event_id": "1700000000003",
+    "inbox_timelines": {
+      "trusted": { "status": "HAS_MORE", "min_entry_id": "1700000000001" },
+      "untrusted": { "status": "AT_END" },
+      "untrusted_low_quality": { "status": "AT_END" }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_heart_bold.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Like (bold)">
+<path d="M21.3291 13.1439C19.9087 15.7519 17.1208 18.5353 12.5052 21.2251L12.0017 21.5185L11.4982 21.2252C6.8815 18.5354 4.09272 15.752 2.67164 13.1441C1.24249 10.5213 1.19364 8.05149 2.12953 6.16007C3.05718 4.28528 4.8965 3.11023 6.93953 3.00742C8.67957 2.91985 10.494 3.60812 12.0013 5.1583C13.5078 3.60815 15.3215 2.91983 17.0611 3.0074C19.1037 3.11022 20.9427 4.28538 21.8703 6.16005C22.8061 8.05135 22.7576 10.5211 21.3291 13.1439Z" fill="currentColor" fill-rule="evenodd"/>
+</svg>

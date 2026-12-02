@@ -1,0 +1,14 @@
+{
+  "use_personalized_trends": true,
+  "use_current_location": false,
+  "use_fun_mode_stories": false,
+  "is_stories_available": false,
+  "places": [
+    {
+      "place_id": "23424829",
+      "name": "Germany",
+      "location_type": "Country"
+    }
+  ],
+  "is_unified_trends": false
+}

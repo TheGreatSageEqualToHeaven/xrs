@@ -1,0 +1,42 @@
+{
+  "num_results": 3,
+  "users": [
+    {
+      "id": 111,
+      "id_str": "111",
+      "name": "Ada Lovelace",
+      "screen_name": "ada",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/111/ada_normal.jpg",
+      "verified": false,
+      "is_blue_verified": true
+    },
+    {
+      "id": 222,
+      "id_str": "222",
+      "name": "Grace Hopper",
+      "screen_name": "grace",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/222/grace_normal.jpg",
+      "verified": false,
+      "is_blue_verified": false
+    },
+    {
+      "id": 333,
+      "id_str": "333",
+      "name": "No Handle",
+      "screen_name": ""
+    },
+    {
+      "id": 111,
+      "id_str": "111",
+      "name": "Ada Lovelace",
+      "screen_name": "ada",
+      "profile_image_url_https": "https://pbs.twimg.com/profile_images/111/ada_normal.jpg"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "Rust",
+      "id": "t-1"
+    }
+  ]
+}

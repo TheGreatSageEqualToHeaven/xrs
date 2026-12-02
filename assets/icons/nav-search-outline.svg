@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_search_stroke.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Explore / Search (outline)">
+<path d="M10.75 1.75C15.7206 1.75 19.75 5.77944 19.75 10.75C19.75 12.8745 19.0111 14.827 17.7803 16.3662L22.207 20.793L20.793 22.207L16.3662 17.7803C14.827 19.0111 12.8745 19.75 10.75 19.75C5.77944 19.75 1.75 15.7206 1.75 10.75C1.75 5.77944 5.77944 1.75 10.75 1.75ZM10.75 3.75C6.88401 3.75 3.75 6.88401 3.75 10.75C3.75 14.616 6.88401 17.75 10.75 17.75C12.6833 17.75 14.4323 16.968 15.7002 15.7002C16.968 14.4323 17.75 12.6833 17.75 10.75C17.75 6.88401 14.616 3.75 10.75 3.75Z" fill="currentColor" fill-rule="evenodd"/>
+</svg>

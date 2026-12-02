@@ -1,0 +1,7 @@
+<!-- Source: res/drawable/ic_vector_communities.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Communities (filled)">
+<path d="M17 13C13.134 13 10 16.134 10 20V21H24V20C24 16.134 20.866 13 17 13Z" fill="currentColor"/>
+<path d="M7 13C3.13401 13 0 16.134 0 20V21H8V20C8 17.6362 8.91265 15.4871 10.4033 13.8818C9.39583 13.3202 8.23534 13 7 13Z" fill="currentColor"/>
+<path d="M17 3C14.7909 3 13 4.79086 13 7C13 9.20914 14.7909 11 17 11C19.2091 11 21 9.20914 21 7C21 4.79086 19.2091 3 17 3Z" fill="currentColor"/>
+<path d="M7 3C4.79086 3 3 4.79086 3 7C3 9.20914 4.79086 11 7 11C9.20914 11 11 9.20914 11 7C11 4.79086 9.20914 3 7 3Z" fill="currentColor"/>
+</svg>

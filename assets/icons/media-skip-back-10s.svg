@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_skip_rewind_10s.xml | original fillColor/strokeColor: #00000000, #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="64.0" height="64.0" viewBox="0 0 64.0 64.0" role="img" aria-label="Back 10 seconds">
+<path d="M9.57,15.41l2.6,8.64 8.64,-2.61M26.93,41.41V23a0.09,0.09 0,0 0,-0.16 -0.07s-2.58,3.69 -4.17,4.78 M37.89,22.52L37.9,22.52A5.7,5.7 0,0 1,43.6 28.22L43.6,35.71A5.7,5.7 0,0 1,37.9 41.41L37.89,41.41A5.7,5.7 0,0 1,32.19 35.71L32.19,28.22A5.7,5.7 0,0 1,37.89 22.52zM37.89,22.52L37.9,22.52A5.7,5.7 0,0 1,43.6 28.22L43.6,35.71A5.7,5.7 0,0 1,37.9 41.41L37.89,41.41A5.7,5.7 0,0 1,32.19 35.71L32.19,28.22A5.7,5.7 0,0 1,37.89 22.52zM12.14,23.94a21.91,21.91 0,1 1,-0.91 13.25" fill="none" stroke="currentColor" stroke-width="4.0" stroke-linecap="round"/>
+</svg>

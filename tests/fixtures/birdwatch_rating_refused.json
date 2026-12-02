@@ -1,0 +1,9 @@
+{
+  "data": {
+    "birdwatchnote_rate_v3": {
+      "type": "BirdwatchError",
+      "error_code": "NOT_ENROLLED",
+      "reason": "You are not enrolled as a contributor"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_quickshare_stroke.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Quick Share (outline)">
+<path d="M4 5.81712C4.00024 3.55833 6.40266 2.10957 8.40039 3.1638L20.1152 9.34642C22.2482 10.4721 22.2481 13.5273 20.1152 14.6531L8.40039 20.8357C6.40253 21.8901 4 20.4414 4 18.1824V5.81712ZM7.4668 4.93236C6.80097 4.58108 6.00024 5.06436 6 5.81712V10.9997H11V12.9997H6V18.1824C6 18.9354 6.80085 19.4186 7.4668 19.0671L19.1816 12.8845C19.8925 12.5092 19.8926 11.4902 19.1816 11.115L7.4668 4.93236Z" fill="currentColor" fill-rule="evenodd"/>
+</svg>

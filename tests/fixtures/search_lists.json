@@ -1,0 +1,80 @@
+{
+  "data": {
+    "search_by_raw_query": {
+      "search_timeline": {
+        "timeline": {
+          "instructions": [
+            {
+              "type": "TimelineAddEntries",
+              "entries": [
+                {
+                  "entryId": "list-5001",
+                  "content": {
+                    "itemContent": {
+                      "itemType": "TimelineList",
+                      "list": {
+                        "id_str": "5001",
+                        "name": "Rust & GPUI",
+                        "description": "Native UI, GPUI internals and crate news.",
+                        "member_count": 4210,
+                        "subscriber_count": 318,
+                        "mode": "Public",
+                        "custom_banner_media": {
+                          "media_info": {
+                            "original_img_url": "https://pbs.twimg.com/media/list-banner.jpg",
+                            "media_url_https": "https://pbs.twimg.com/media/list-banner_400x400.jpg"
+                          }
+                        },
+                        "user_results": {
+                          "result": {
+                            "rest_id": "111",
+                            "core": {
+                              "screen_name": "ada",
+                              "name": "Ada Lovelace"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "entryId": "list-5002",
+                  "content": {
+                    "itemContent": {
+                      "itemType": "TimelineList",
+                      "list": {
+                        "id_str": "5002",
+                        "name": "X Engineering",
+                        "member_count": 862,
+                        "subscriber_count": 41,
+                        "mode": "Private",
+                        "user_results": {
+                          "result": {
+                            "rest_id": "222",
+                            "core": {
+                              "screen_name": "grace",
+                              "name": "Grace Hopper"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "entryId": "cursor-bottom-2",
+                  "content": {
+                    "entryType": "TimelineTimelineCursor",
+                    "value": "LISTS-NEXT",
+                    "cursorType": "Bottom"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

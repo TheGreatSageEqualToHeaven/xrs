@@ -1,0 +1,12 @@
+# Stable rustfmt only (no nightly toolchain is installed). Run: cargo fmt --all
+edition = "2024"
+style_edition = "2024"
+max_width = 100
+newline_style = "Unix"
+use_field_init_shorthand = true
+use_try_shorthand = true
+# Nightly-only options we would like once a nightly is available:
+# imports_granularity = "Module"
+# group_imports = "StdExternalCrate"
+# wrap_comments = true
+# comment_width = 100

@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_quickshare.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Quick Share (filled)">
+<path d="M4 5.81686C4.00028 3.55811 6.40268 2.10934 8.40039 3.16354L20.1152 9.34616C22.2481 10.4719 22.248 13.527 20.1152 14.6528L8.40039 20.8354C6.40253 21.8898 4 20.4411 4 18.1821V12.9995H11V10.9995H4V5.81686Z" fill="currentColor"/>
+</svg>

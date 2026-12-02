@@ -1,0 +1,5 @@
+<!-- Source: res/drawable/ic_vector_media_collapse.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Collapse media">
+<path d="M11 21H9V16.4141L3.95703 21.457L2.54297 20.043L7.58594 15H3V13H11V21Z" fill="currentColor"/>
+<path d="M21.457 3.95703L16.4141 9H21V11H13V3H15V7.58594L20.043 2.54297L21.457 3.95703Z" fill="currentColor"/>
+</svg>

@@ -1,0 +1,167 @@
+{
+  "data": {
+    "gif_enumerate_category_slice": {
+      "slice_info": {
+        "next_cursor": null
+      },
+      "items": [
+        {
+          "id": "sample_wave",
+          "alt_text": "A waving hand",
+          "provider": {
+            "id": "sample",
+            "display_name": "Sample GIFs"
+          },
+          "full_image": {
+            "height": 90,
+            "width": 160,
+            "url": "fixture://gif/wave",
+            "still_image_url": "fixture://gif/wave"
+          },
+          "thumbnail_images": [
+            {
+              "height": 90,
+              "width": 160,
+              "url": "fixture://gif/wave",
+              "still_image_url": "fixture://gif/wave"
+            }
+          ],
+          "fixture_search": {
+            "words": "hi hello greeting",
+            "category": "Reactions"
+          }
+        },
+        {
+          "id": "sample_cheer",
+          "alt_text": "Streamers and confetti",
+          "provider": {
+            "id": "sample",
+            "display_name": "Sample GIFs"
+          },
+          "full_image": {
+            "height": 90,
+            "width": 160,
+            "url": "fixture://gif/cheer",
+            "still_image_url": "fixture://gif/cheer"
+          },
+          "thumbnail_images": [
+            {
+              "height": 90,
+              "width": 160,
+              "url": "fixture://gif/cheer",
+              "still_image_url": "fixture://gif/cheer"
+            }
+          ],
+          "fixture_search": {
+            "words": "yay party win celebration",
+            "category": "Celebration"
+          }
+        },
+        {
+          "id": "sample_heart",
+          "alt_text": "A pulsing heart",
+          "provider": {
+            "id": "sample",
+            "display_name": "Sample GIFs"
+          },
+          "full_image": {
+            "height": 90,
+            "width": 160,
+            "url": "fixture://gif/heart",
+            "still_image_url": "fixture://gif/heart"
+          },
+          "thumbnail_images": [
+            {
+              "height": 90,
+              "width": 160,
+              "url": "fixture://gif/heart",
+              "still_image_url": "fixture://gif/heart"
+            }
+          ],
+          "fixture_search": {
+            "words": "love adore thanks",
+            "category": "Reactions"
+          }
+        },
+        {
+          "id": "sample_laugh",
+          "alt_text": "A bouncing smile",
+          "provider": {
+            "id": "sample",
+            "display_name": "Sample GIFs"
+          },
+          "full_image": {
+            "height": 90,
+            "width": 160,
+            "url": "fixture://gif/laugh",
+            "still_image_url": "fixture://gif/laugh"
+          },
+          "thumbnail_images": [
+            {
+              "height": 90,
+              "width": 160,
+              "url": "fixture://gif/laugh",
+              "still_image_url": "fixture://gif/laugh"
+            }
+          ],
+          "fixture_search": {
+            "words": "haha funny lol",
+            "category": "Reactions"
+          }
+        },
+        {
+          "id": "sample_rain",
+          "alt_text": "A rain cloud",
+          "provider": {
+            "id": "sample",
+            "display_name": "Sample GIFs"
+          },
+          "full_image": {
+            "height": 90,
+            "width": 160,
+            "url": "fixture://gif/rain",
+            "still_image_url": "fixture://gif/rain"
+          },
+          "thumbnail_images": [
+            {
+              "height": 90,
+              "width": 160,
+              "url": "fixture://gif/rain",
+              "still_image_url": "fixture://gif/rain"
+            }
+          ],
+          "fixture_search": {
+            "words": "sad weather rain",
+            "category": "Mood"
+          }
+        },
+        {
+          "id": "sample_spark",
+          "alt_text": "A spinning star",
+          "provider": {
+            "id": "sample",
+            "display_name": "Sample GIFs"
+          },
+          "full_image": {
+            "height": 90,
+            "width": 160,
+            "url": "fixture://gif/spark",
+            "still_image_url": "fixture://gif/spark"
+          },
+          "thumbnail_images": [
+            {
+              "height": 90,
+              "width": 160,
+              "url": "fixture://gif/spark",
+              "still_image_url": "fixture://gif/spark"
+            }
+          ],
+          "fixture_search": {
+            "words": "wow shiny sparkle",
+            "category": "Celebration"
+          }
+        }
+      ]
+    }
+  }
+}

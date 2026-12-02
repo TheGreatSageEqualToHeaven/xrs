@@ -1,0 +1,159 @@
+{
+  "data": {
+    "user": {
+      "result": {
+        "__typename": "User",
+        "timeline": {
+          "instructions": [
+            {
+              "type": "TimelineClearCache"
+            },
+            {
+              "type": "TimelineTerminateTimeline",
+              "direction": "Top"
+            },
+            {
+              "type": "TimelineAddEntries",
+              "entries": [
+                {
+                  "entryId": "user-101",
+                  "content": {
+                    "__typename": "TimelineTimelineItem",
+                    "entryType": "TimelineTimelineItem",
+                    "itemContent": {
+                      "__typename": "TimelineUser",
+                      "itemType": "TimelineUser",
+                      "userDisplayType": "User",
+                      "user_results": {
+                        "result": {
+                          "__typename": "User",
+                          "rest_id": "201",
+                          "is_blue_verified": true,
+                          "verification": {
+                            "verified": true,
+                            "verified_type": "Blue"
+                          },
+                          "core": {
+                            "name": "Anonyma Example",
+                            "screen_name": "anonyma",
+                            "created_at": "Tue Aug 12 18:03:42 +0000 2014"
+                          },
+                          "avatar": {
+                            "image_url": "https://example.test/avatars/anonyma.jpg"
+                          },
+                          "profile_bio": {
+                            "description": "Compilers and notes"
+                          },
+                          "relationship_perspectives": {
+                            "following": true,
+                            "followed_by": false
+                          },
+                          "relationship_counts": {
+                            "followers": 100,
+                            "following": 42
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "entryId": "user-102",
+                  "content": {
+                    "__typename": "TimelineTimelineItem",
+                    "entryType": "TimelineTimelineItem",
+                    "itemContent": {
+                      "__typename": "TimelineUser",
+                      "itemType": "TimelineUser",
+                      "userDisplayType": "User",
+                      "user_results": {
+                        "result": {
+                          "__typename": "User",
+                          "rest_id": "202",
+                          "is_blue_verified": false,
+                          "verification": {
+                            "verified": false
+                          },
+                          "core": {
+                            "name": "Anonymised Sample",
+                            "screen_name": "gracenote",
+                            "created_at": "Tue Aug 12 18:03:42 +0000 2014"
+                          },
+                          "avatar": {
+                            "image_url": "https://example.test/avatars/sample.jpg"
+                          },
+                          "profile_bio": {
+                            "description": "Nanoseconds"
+                          },
+                          "relationship_perspectives": {
+                            "following": false,
+                            "followed_by": false
+                          },
+                          "relationship_counts": {
+                            "followers": 3400,
+                            "following": 42
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "entryId": "user-101",
+                  "content": {
+                    "__typename": "TimelineTimelineItem",
+                    "entryType": "TimelineTimelineItem",
+                    "itemContent": {
+                      "__typename": "TimelineUser",
+                      "itemType": "TimelineUser",
+                      "userDisplayType": "User",
+                      "user_results": {
+                        "result": {
+                          "__typename": "User",
+                          "rest_id": "201",
+                          "is_blue_verified": true,
+                          "verification": {
+                            "verified": true,
+                            "verified_type": "Blue"
+                          },
+                          "core": {
+                            "name": "Anonyma Example",
+                            "screen_name": "anonyma",
+                            "created_at": "Tue Aug 12 18:03:42 +0000 2014"
+                          },
+                          "avatar": {
+                            "image_url": "https://example.test/avatars/anonyma.jpg"
+                          },
+                          "profile_bio": {
+                            "description": ""
+                          },
+                          "relationship_perspectives": {
+                            "following": false,
+                            "followed_by": false
+                          },
+                          "relationship_counts": {
+                            "followers": 100,
+                            "following": 42
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "entryId": "cursor-bottom-1",
+                  "content": {
+                    "__typename": "TimelineTimelineCursor",
+                    "entryType": "TimelineTimelineCursor",
+                    "cursorType": "Bottom",
+                    "value": "MUTUAL-BOTTOM"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

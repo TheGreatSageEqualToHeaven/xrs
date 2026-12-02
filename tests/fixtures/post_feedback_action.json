@@ -1,0 +1,71 @@
+{
+  "_comment": "Both action blocks are verbatim from the signed-in client's responseObjects.feedbackActions (a captured x-web reference); the entry names only the DontLike key, as that page did.",
+  "instructions": [
+    {
+      "type": "TimelineAddEntries",
+      "entries": [
+        {
+          "entryId": "tweet-1",
+          "content": {
+            "__typename": "TimelineTimelineItem",
+            "entryType": "TimelineTimelineItem",
+            "itemContent": {
+              "__typename": "TimelineTweet",
+              "tweet_results": {
+                "result": {
+                  "rest_id": "1",
+                  "legacy": {
+                    "full_text": "A post the timeline offered fewer of",
+                    "favorite_count": 2
+                  }
+                }
+              }
+            }
+          },
+          "feedbackInfo": {
+            "feedbackKeys": [
+              "10779579646206669193"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "responseObjects": {
+    "feedbackActions": [
+      {
+        "key": "10704711568346398269",
+        "value": {
+          "clientEventInfo": {
+            "action": "click",
+            "element": "feedback_notrelevant"
+          },
+          "confirmation": "Thanks. You’ll see fewer posts like this.",
+          "feedbackType": "NotRelevant",
+          "feedbackUrl": "/2/timeline/feedback.json?feedback_type=NotRelevant&action_metadata=SRwWqIDdzb7F%2BoQ7ABaAoPanEwA%3D",
+          "hasUndoAction": true,
+          "prompt": "This post isn’t relevant"
+        }
+      },
+      {
+        "key": "10779579646206669193",
+        "value": {
+          "childKeys": [
+            "12400715071453984960",
+            "3725731508080074101"
+          ],
+          "clientEventInfo": {
+            "action": "click",
+            "element": "feedback_dontlike"
+          },
+          "confirmation": "Thanks. X will use this to make your timeline better.",
+          "feedbackType": "DontLike",
+          "feedbackUrl": "/2/timeline/feedback.json?feedback_type=DontLike&action_metadata=SSwWosLd1YPvtYU7ACaAgN7Vm%2Biwvi8AFoCg9qcTAA%3D%3D",
+          "hasUndoAction": true,
+          "icon": "Frown",
+          "prompt": "Not interested in this post"
+        }
+      }
+    ]
+  }
+}

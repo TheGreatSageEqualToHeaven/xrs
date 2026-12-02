@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_checkmark_circle_fill.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Check in circle (filled)">
+<path d="M12 2C17.5228 2 22 6.47715 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2ZM10.6299 13.5391L8.67285 11.7598L7.32715 13.2402L10.8691 16.46L16.2842 9.62109L14.7158 8.37891L10.6299 13.5391Z" fill="currentColor" fill-rule="evenodd"/>
+</svg>

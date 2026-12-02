@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_reply.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Reply (filled)">
+<path d="M14.1211 2C18.6105 2 22.25 5.6395 22.25 10.1289C22.25 13.087 20.6425 15.8119 18.0537 17.2432L10 21.6953V18.0059L9.93262 18.0068C5.44335 18.1066 1.75013 14.4952 1.75 10.0049C1.75 5.58404 5.33404 2 9.75488 2H14.1211Z" fill="currentColor" fill-rule="evenodd"/>
+</svg>

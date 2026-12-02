@@ -1,0 +1,5 @@
+<!-- Authored for the client-side Windows titlebar, not converted from the APK. Windows 11 restore glyph: the front square plus the top and right edges of the square behind it. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="10.0" height="10.0" viewBox="0 0 10.0 10.0" role="img" aria-label="Restore">
+<path d="M2.5 0.5H9.5V7.5" stroke="currentColor" stroke-width="1" fill="none"/>
+<rect x="0.5" y="2.5" width="7.0" height="7.0" stroke="currentColor" stroke-width="1" fill="none"/>
+</svg>

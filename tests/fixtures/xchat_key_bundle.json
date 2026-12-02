@@ -1,0 +1,47 @@
+{
+  "data": {
+    "user_results_by_rest_ids": [
+      {
+        "__typename": "UserResults",
+        "rest_id": "1000000000000000001",
+        "result": {
+          "__typename": "User",
+          "chat_permissions": {
+            "__typename": "UserDMPermissions",
+            "can_dm": true,
+            "can_dm_on_xchat": true,
+            "dm_blocking": false,
+            "passes_premium_check": true
+          },
+          "get_public_keys": {
+            "__typename": "GetPublicKeysResult",
+            "is_managed_pin_user": false,
+            "public_keys_with_token_map": [
+              {
+                "__typename": "PublicKeyWithTokenMap",
+                "public_key_with_metadata": {
+                  "__typename": "XChatPublicKeyWithMetadata",
+                  "public_key": {
+                    "__typename": "XChatPublicKey",
+                    "identity_public_key_signature": "c2lnbmF0dXJlLXN5bnRoZXRpYw==",
+                    "public_key": "c3ludGhldGljLXAtMjU2LXB1YmxpYy1rZXk=",
+                    "registration_method": "CustomPin",
+                    "signing_public_key": "c3ludGhldGljLXNpZ25pbmctcHVibGljLWtleQ=="
+                  },
+                  "key_version": "1",
+                  "created_at_ms": "1700000000000"
+                },
+                "token_map": {
+                  "__typename": "KeyStoreTokenMap",
+                  "key_store_token_map_json": "{\"realms\":[{\"id\":\"00000000000000000000000000000001\",\"address\":\"https://realm-a.example/\"},{\"id\":\"00000000000000000000000000000002\",\"address\":\"https://realm-b.example/\",\"public_key\":\"0102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f20\"}],\"register_threshold\":2,\"recover_threshold\":2,\"pin_hashing_mode\":\"Standard2019\"}",
+                  "token_a": "c3ludGhldGljLXRva2VuLWE=",
+                  "token_b": "c3ludGhldGljLXRva2VuLWI="
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

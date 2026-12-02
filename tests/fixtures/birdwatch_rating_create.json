@@ -1,0 +1,14 @@
+{
+  "data": {
+    "birdwatchnote_rate_v3": {
+      "type": "BirdwatchNoteRating",
+      "rating_status": "CurrentlyRatedHelpful",
+      "note_id": "1234567890",
+      "helpfulness_level": "Helpful",
+      "helpful_tags": [
+        "GoodSource"
+      ],
+      "created_at": 1764547200
+    }
+  }
+}

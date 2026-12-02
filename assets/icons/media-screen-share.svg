@@ -1,0 +1,5 @@
+<!-- Source: res/drawable/ic_vector_screen_share.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Screen share">
+<path d="M17,22H7L12,15L17,22Z" fill="currentColor"/>
+<path d="M17.5,3C20.261,3 22.5,5.239 22.5,8V14.5C22.5,17.205 20.352,19.406 17.669,19.495L16.244,17.5H17.5C19.157,17.5 20.5,16.157 20.5,14.5V8C20.5,6.343 19.157,5 17.5,5H6.5C4.843,5 3.5,6.343 3.5,8V14.5L3.504,14.654C3.584,16.239 4.895,17.5 6.5,17.5H7.756L6.33,19.495C3.733,19.408 1.638,17.343 1.507,14.757L1.5,14.5V8C1.5,5.239 3.739,3 6.5,3H17.5Z" fill="currentColor"/>
+</svg>

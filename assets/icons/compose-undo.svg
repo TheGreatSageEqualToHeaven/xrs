@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_undo.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Undo">
+<path d="M20 13C20 10.2386 17.7614 8 15 8H5.41406L7.70703 10.293L6.29297 11.707L1.58594 7L6.29297 2.29297L7.70703 3.70703L5.41406 6H15C18.866 6 22 9.13401 22 13C22 16.866 18.866 20 15 20H8V18H15C17.7614 18 20 15.7614 20 13Z" fill="currentColor"/>
+</svg>

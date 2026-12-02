@@ -1,0 +1,6 @@
+<!-- Source: res/drawable/ic_vector_following.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Following">
+<path d="M21.8867 16.2227L17.7461 22.4346L14.1006 19.7002L15.2998 18.0996L17.2539 19.5654L20.2227 15.1133L21.8867 16.2227Z" fill="currentColor"/>
+<path d="M12 13C14.2114 13 16.2131 13.8974 17.6611 15.3477L16.7627 16.6963L16.5 16.5C16.0755 16.1816 15.5419 16.045 15.0166 16.1201C14.5569 16.1859 14.1363 16.4086 13.8252 16.748L13.6992 16.9004L12.5 18.501C11.838 19.3845 12.0173 20.6372 12.9004 21.2998L13.834 22H4V21C4 16.5817 7.58172 13 12 13Z" fill="currentColor"/>
+<path d="M12 2C14.4853 2 16.5 4.01472 16.5 6.5C16.5 8.98528 14.4853 11 12 11C9.51472 11 7.5 8.98528 7.5 6.5C7.5 4.01472 9.51472 2 12 2Z" fill="currentColor"/>
+</svg>

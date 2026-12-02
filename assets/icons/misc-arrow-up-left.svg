@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_arrow_up_left.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Arrow up-left">
+<path d="M5.99998 6H16.5V8H9.41405L18.414 17L17 18.4141L7.99998 9.41406V16.5H5.99998V6Z" fill="currentColor"/>
+</svg>

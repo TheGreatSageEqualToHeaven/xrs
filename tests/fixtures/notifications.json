@@ -1,0 +1,126 @@
+{
+  "globalObjects": {
+    "users": {
+      "7": {
+        "id_str": "7",
+        "name": "Ada",
+        "screen_name": "ada",
+        "profile_image_url_https": "https://pbs.twimg.com/a_normal.jpg"
+      },
+      "8": {
+        "id_str": "8",
+        "name": "Bob",
+        "screen_name": "bob"
+      },
+      "9": {
+        "id_str": "9",
+        "name": "Me",
+        "screen_name": "me"
+      }
+    },
+    "tweets": {
+      "100": {
+        "id_str": "100",
+        "full_text": "Mentioned post",
+        "user_id_str": "7",
+        "created_at": "Sun Nov 29 10:00:00 +0000 2026"
+      },
+      "200": {
+        "id_str": "200",
+        "full_text": "My post",
+        "user_id_str": "9",
+        "created_at": "Sat Nov 28 10:00:00 +0000 2026"
+      }
+    },
+    "notifications": {
+      "N1": {
+        "id": "N1",
+        "timestampMs": "1790518168171",
+        "icon": {
+          "id": "heart_icon"
+        },
+        "message": {
+          "text": "Ada and 1 other liked your post"
+        }
+      }
+    }
+  },
+  "timeline": {
+    "id": "Notifications",
+    "instructions": [
+      {
+        "clearCache": {}
+      },
+      {
+        "addEntries": {
+          "entries": [
+            {
+              "entryId": "cursor-top-1",
+              "sortIndex": "3",
+              "content": {
+                "operation": {
+                  "cursor": {
+                    "value": "top-cursor",
+                    "cursorType": "Top"
+                  }
+                }
+              }
+            },
+            {
+              "entryId": "tweet-100",
+              "sortIndex": "2",
+              "content": {
+                "item": {
+                  "content": {
+                    "tweet": {
+                      "id": "100",
+                      "displayType": "Tweet"
+                    }
+                  },
+                  "clientEventInfo": {
+                    "element": "user_mentioned_you"
+                  }
+                }
+              }
+            },
+            {
+              "entryId": "notification-N1",
+              "sortIndex": "1",
+              "content": {
+                "item": {
+                  "content": {
+                    "notification": {
+                      "id": "N1",
+                      "fromUsers": [
+                        "7",
+                        "8"
+                      ],
+                      "targetTweets": [
+                        "200"
+                      ]
+                    }
+                  },
+                  "clientEventInfo": {
+                    "element": "users_liked_your_tweet"
+                  }
+                }
+              }
+            },
+            {
+              "entryId": "cursor-bottom-0",
+              "sortIndex": "0",
+              "content": {
+                "operation": {
+                  "cursor": {
+                    "value": "bottom-cursor",
+                    "cursorType": "Bottom"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

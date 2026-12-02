@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_pause.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Pause (filled)">
+<path d="M4 2h5v20H4V2Zm11 20h5V2h-5v20Z" fill="currentColor"/>
+</svg>

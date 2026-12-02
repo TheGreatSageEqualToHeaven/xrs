@@ -1,0 +1,129 @@
+{
+  "data": {
+    "explore_page": {
+      "body": {
+        "initialTimeline": {
+          "timeline": {
+            "timeline": {
+              "instructions": [
+                {
+                  "type": "TimelineAddEntries",
+                  "entries": [
+                    {
+                      "entryId": "trend-#SampleTag",
+                      "content": {
+                        "__typename": "TimelineTimelineItem",
+                        "entryType": "TimelineTimelineItem",
+                        "clientEventInfo": {
+                          "component": "unified_events",
+                          "element": "trend"
+                        },
+                        "feedbackInfo": {
+                          "feedbackKeys": [
+                            "-1336659320",
+                            "1628041751",
+                            "15718569",
+                            "-619311538",
+                            "-1457103155",
+                            "2103484841"
+                          ],
+                          "feedbackMetadata": "DwABCwAAAAEAAAAHI05pb3NnYQoAA/3NIhrET6MmBgAEAAEIAAYAAAACAA=="
+                        },
+                        "itemContent": {
+                          "__typename": "TimelineTrend",
+                          "itemType": "TimelineTrend",
+                          "name": "#SampleTag",
+                          "trend_metadata": {
+                            "domain_context": "Politics · Trending",
+                            "url": {
+                              "url": "twitter://search/?query=%23SampleTag&src=trend_click",
+                              "urlType": "DeepLink"
+                            }
+                          },
+                          "trend_url": {
+                            "url": "twitter://search/?query=%23SampleTag&src=trend_click",
+                            "urlType": "DeepLink"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      },
+      "responseObjects": {
+        "feedbackActions": [
+          {
+            "key": "-1336659320",
+            "value": {
+              "confirmation": "Thanks. Refresh this page to update these trends.",
+              "confirmationDisplayType": "BottomSheet",
+              "feedbackType": "SeeFewer",
+              "feedbackUrl": "/2/guide/insert_feedback/trend_irrelevant_content_feedback_key.json",
+              "hasUndoAction": false,
+              "prompt": "The associated content is not relevant"
+            }
+          },
+          {
+            "key": "1628041751",
+            "value": {
+              "confirmation": "Thanks. Refresh this page to update these trends.",
+              "confirmationDisplayType": "Inline",
+              "feedbackType": "SeeFewer",
+              "feedbackUrl": "/2/guide/insert_feedback/trend_spam_feedback_key.json",
+              "hasUndoAction": false,
+              "prompt": "This trend is spam"
+            }
+          },
+          {
+            "key": "15718569",
+            "value": {
+              "confirmation": "Thanks. Refresh this page to update these trends.",
+              "confirmationDisplayType": "Inline",
+              "feedbackType": "SeeFewer",
+              "feedbackUrl": "/2/guide/insert_feedback/trend_abusive_feedback_key.json",
+              "hasUndoAction": false,
+              "prompt": "This trend is abusive or harmful"
+            }
+          },
+          {
+            "key": "-619311538",
+            "value": {
+              "confirmation": "Thanks. Refresh this page to update these trends.",
+              "confirmationDisplayType": "Inline",
+              "feedbackType": "SeeFewer",
+              "feedbackUrl": "/2/guide/insert_feedback/trend_not_interested_in_this_feedback_key.json",
+              "hasUndoAction": false,
+              "prompt": "Not interested in this"
+            }
+          },
+          {
+            "key": "-1457103155",
+            "value": {
+              "confirmation": "Thanks. Refresh this page to update these trends.",
+              "confirmationDisplayType": "Inline",
+              "feedbackType": "SeeFewer",
+              "feedbackUrl": "/2/guide/insert_feedback/trend_duplicate_feedback_key.json",
+              "hasUndoAction": false,
+              "prompt": "This trend is a duplicate"
+            }
+          },
+          {
+            "key": "2103484841",
+            "value": {
+              "confirmation": "Thanks. Refresh this page to update these trends.",
+              "confirmationDisplayType": "BottomSheet",
+              "feedbackType": "SeeFewer",
+              "feedbackUrl": "/2/guide/insert_feedback/trend_abusive_or_harmful_feedback_key.json",
+              "hasUndoAction": false,
+              "prompt": "This trend is harmful or spammy"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

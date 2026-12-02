@@ -1,0 +1,5 @@
+<!-- Source: res/drawable/ic_vector_text_size.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Text size">
+<path d="M6.75293 9.48047L9.87305 18H7.68945L7.06543 16.0801H3.9209L3.29688 18H1.125L4.24512 9.48047H6.75293ZM5.48145 11.0518C5.39746 11.5197 5.26452 11.9517 5.14453 12.3477L4.41309 14.5918H6.57324L5.84082 12.3477C5.72085 11.9518 5.58886 11.5196 5.50488 11.0518H5.48145Z" fill="currentColor" fill-rule="evenodd"/>
+<path d="M18.2754 5.92969L22.6953 18H19.6016L18.7178 15.2803H14.2637L13.3799 18H10.3027L14.7227 5.92969H18.2754ZM16.4736 8.15723C16.3546 8.82013 16.168 9.43223 15.998 9.99316L14.9609 13.1719H18.0205L16.9834 9.99316C16.8134 9.43223 16.6268 8.82013 16.5078 8.15723H16.4736Z" fill="currentColor" fill-rule="evenodd"/>
+</svg>

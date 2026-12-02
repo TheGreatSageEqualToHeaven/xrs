@@ -1,0 +1,320 @@
+{
+ "data": {
+  "threaded_conversation_with_injections_v2": {
+   "instructions": [
+    {
+     "type": "TimelineClearCache"
+    },
+    {
+     "type": "TimelineAddEntries",
+     "entries": [
+      {
+       "entryId": "tweet-301",
+       "sortIndex": "401",
+       "content": {
+        "entryType": "TimelineTimelineItem",
+        "__typename": "TimelineTimelineItem",
+        "itemContent": {
+         "entryType": "TimelineTweet",
+         "__typename": "TimelineTweet",
+         "tweet_results": {
+          "result": {
+           "__typename": "Tweet",
+           "rest_id": "301",
+           "core": {
+            "user_results": {
+             "result": {
+              "rest_id": 11,
+              "core": {
+               "name": "Ada Root",
+               "screen_name": "adaroot"
+              },
+              "legacy": {}
+             }
+            }
+           },
+           "legacy": {
+            "full_text": "Thread root",
+            "created_at": "Wed Nov 25 10:00:00 +0000 2026",
+            "conversation_id_str": "301",
+            "in_reply_to_status_id_str": null,
+            "favorite_count": 0,
+            "reply_count": 2,
+            "retweet_count": 0
+           }
+          }
+         }
+        },
+        "displayType": "Tweet"
+       }
+      },
+      {
+       "entryId": "tweet-302",
+       "sortIndex": "402",
+       "content": {
+        "entryType": "TimelineTimelineItem",
+        "__typename": "TimelineTimelineItem",
+        "itemContent": {
+         "entryType": "TimelineTweet",
+         "__typename": "TimelineTweet",
+         "tweet_results": {
+          "result": {
+           "__typename": "Tweet",
+           "rest_id": "302",
+           "core": {
+            "user_results": {
+             "result": {
+              "rest_id": 11,
+              "core": {
+               "name": "Ada Root",
+               "screen_name": "adaroot"
+              },
+              "legacy": {}
+             }
+            }
+           },
+           "legacy": {
+            "full_text": "Ancestor above the focal post",
+            "created_at": "Wed Nov 25 10:00:00 +0000 2026",
+            "conversation_id_str": "301",
+            "in_reply_to_screen_name": "adaroot",
+            "in_reply_to_status_id_str": "301",
+            "favorite_count": 0,
+            "reply_count": 0,
+            "retweet_count": 0
+           }
+          }
+         }
+        },
+        "displayType": "Tweet"
+       }
+      },
+      {
+       "entryId": "tweet-303",
+       "sortIndex": "403",
+       "content": {
+        "entryType": "TimelineTimelineItem",
+        "__typename": "TimelineTimelineItem",
+        "itemContent": {
+         "entryType": "TimelineTweet",
+         "__typename": "TimelineTweet",
+         "tweet_results": {
+          "result": {
+           "__typename": "Tweet",
+           "rest_id": "303",
+           "core": {
+            "user_results": {
+             "result": {
+              "rest_id": 11,
+              "core": {
+               "name": "Ada Root",
+               "screen_name": "adaroot"
+              },
+              "legacy": {}
+             }
+            }
+           },
+           "legacy": {
+            "full_text": "Focal post of the thread",
+            "created_at": "Wed Nov 25 10:00:00 +0000 2026",
+            "conversation_id_str": "301",
+            "in_reply_to_screen_name": "adaroot",
+            "in_reply_to_status_id_str": "302",
+            "favorite_count": 12,
+            "reply_count": 2,
+            "retweet_count": 0
+           }
+          }
+         }
+        },
+        "displayType": "Tweet"
+       }
+      },
+      {
+       "entryId": "conversationthread-304",
+       "sortIndex": "804",
+       "content": {
+        "entryType": "TimelineTimelineModule",
+        "__typename": "TimelineTimelineModule",
+        "items": [
+         {
+          "entryId": "conversationthread-304-tweet-304",
+          "sortIndex": "504",
+          "item": {
+           "itemContent": {
+            "entryType": "TimelineTweet",
+            "__typename": "TimelineTweet",
+            "tweet_results": {
+             "result": {
+              "__typename": "Tweet",
+              "rest_id": "304",
+              "core": {
+               "user_results": {
+                "result": {
+                 "rest_id": 11,
+                 "core": {
+                  "name": "Ada Root",
+                  "screen_name": "adaroot"
+                 },
+                 "legacy": {}
+                }
+               }
+              },
+              "legacy": {
+               "full_text": "First reply",
+               "created_at": "Wed Nov 25 10:00:00 +0000 2026",
+               "conversation_id_str": "301",
+               "in_reply_to_screen_name": "adaroot",
+            "in_reply_to_status_id_str": "303",
+               "favorite_count": 0,
+               "reply_count": 0,
+               "retweet_count": 0
+              }
+             }
+            }
+           },
+           "displayType": "VerticalConversation"
+          }
+         },
+         {
+          "entryId": "conversationthread-305-tweet-305",
+          "sortIndex": "505",
+          "item": {
+           "itemContent": {
+            "entryType": "TimelineTweet",
+            "__typename": "TimelineTweet",
+            "tweet_results": {
+             "result": {
+              "__typename": "Tweet",
+              "rest_id": "305",
+              "core": {
+               "user_results": {
+                "result": {
+                 "rest_id": 11,
+                 "core": {
+                  "name": "Ada Root",
+                  "screen_name": "adaroot"
+                 },
+                 "legacy": {}
+                }
+               }
+              },
+              "legacy": {
+               "full_text": "Nested reply",
+               "created_at": "Wed Nov 25 10:00:00 +0000 2026",
+               "conversation_id_str": "301",
+               "in_reply_to_screen_name": "adaroot",
+            "in_reply_to_status_id_str": "304",
+               "favorite_count": 0,
+               "reply_count": 0,
+               "retweet_count": 0
+              }
+             }
+            }
+           },
+           "displayType": "VerticalConversation"
+          }
+         },
+         {
+          "entryId": "conversationthread-cursor-chain-304",
+          "sortIndex": "900",
+          "item": {
+           "itemContent": {
+            "entryType": "TimelineTimelineCursor",
+            "__typename": "TimelineTimelineCursor",
+            "cursorType": "ShowMore",
+            "value": "chain-304",
+            "displayTreatment": {
+             "actionText": "Show more"
+            }
+           },
+           "displayType": "VerticalConversation"
+          }
+         }
+        ],
+        "displayType": "VerticalConversation"
+       }
+      },
+      {
+       "entryId": "conversationthread-306",
+       "sortIndex": "806",
+       "content": {
+        "entryType": "TimelineTimelineModule",
+        "__typename": "TimelineTimelineModule",
+        "items": [
+         {
+          "entryId": "conversationthread-306-tweet-306",
+          "sortIndex": "506",
+          "item": {
+           "itemContent": {
+            "entryType": "TimelineTweet",
+            "__typename": "TimelineTweet",
+            "tweet_results": {
+             "result": {
+              "__typename": "Tweet",
+              "rest_id": "306",
+              "core": {
+               "user_results": {
+                "result": {
+                 "rest_id": 11,
+                 "core": {
+                  "name": "Ada Root",
+                  "screen_name": "adaroot"
+                 },
+                 "legacy": {}
+                }
+               }
+              },
+              "legacy": {
+               "full_text": "Second reply",
+               "created_at": "Wed Nov 25 10:00:00 +0000 2026",
+               "conversation_id_str": "301",
+               "in_reply_to_screen_name": "adaroot",
+            "in_reply_to_status_id_str": "303",
+               "favorite_count": 0,
+               "reply_count": 0,
+               "retweet_count": 0
+              }
+             }
+            }
+           },
+           "displayType": "VerticalConversation"
+          }
+         }
+        ],
+        "displayType": "VerticalConversation"
+       }
+      },
+      {
+       "entryId": "tweet-308",
+       "sortIndex": "408",
+       "content": {
+        "itemContent": {
+         "tweet_results": {
+          "result": {
+           "__typename": "TweetTombstone"
+          }
+         }
+        }
+       }
+      },
+      {
+       "entryId": "cursor-bottom-replies-page-2",
+       "sortIndex": "999",
+       "content": {
+        "entryType": "TimelineTimelineCursor",
+        "__typename": "TimelineTimelineCursor",
+        "cursorType": "Bottom",
+        "value": "replies-page-2"
+       }
+      }
+     ]
+    },
+    {
+     "type": "TimelineTerminateTimeline",
+     "direction": "Top"
+    }
+   ]
+  }
+ }
+}

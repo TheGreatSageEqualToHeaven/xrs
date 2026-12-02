@@ -1,0 +1,48 @@
+{
+  "data": {
+    "get_initial_chat_page": {
+      "__typename": "XChatGetInitialChatPageResponse",
+      "cursor": {
+        "__typename": "XChatGetMessageEventsPageEndCursor",
+        "pull_finished": true
+      },
+      "encoded_message_events": [
+        "CwABAAAAJzEwMDAwMDAwMDAwMDAwMDAwMDE6OTAwMDAwMDAwMDAwMDAwMDAwMQsAAwAAABMxMDAwMDAwMDAwMDAwMDAwMDAyCwAGAAAADTE3MDAwMDAwMDAwMDALAQAAAAAXRmlyc3Qgc3ludGhldGljIHByZXZpZXc=",
+        "CwABAAAAJzEwMDAwMDAwMDAwMDAwMDAwMDE6OTAwMDAwMDAwMDAwMDAwMDAwMQsAAwAAABMxMDAwMDAwMDAwMDAwMDAwMDAzCwAGAAAADTE3MDAwMDA2MDAwMDALAQAAAAAYU2Vjb25kIHN5bnRoZXRpYyBwcmV2aWV3",
+        "CwABAAAAJzEwMDAwMDAwMDAwMDAwMDAwMDI6OTAwMDAwMDAwMDAwMDAwMDAwMQsAAwAAABMxMDAwMDAwMDAwMDAwMDAwMDAyCwAGAAAADTE3MDAwMDAzMDAwMDALAQAAAAAZQW5vdGhlciBzeW50aGV0aWMgcHJldmlldw=="
+      ],
+      "enabled_grok_bot_in_x_chat": false,
+      "grok_bot_prompt": null,
+      "message_requests_count": 0,
+      "message_requests_info": {
+        "__typename": "XChatMessageRequestInfo",
+        "priority_count": 0,
+        "hidden_count": 0,
+        "unseen_count": 0,
+        "relevant_users_results": [
+          {
+            "__typename": "XChatMessageRequestUserResult",
+            "result": {
+              "__typename": "User",
+              "rest_id": "1000000000000000002",
+              "core": {
+                "__typename": "UserCore",
+                "name": "Ada Example",
+                "screen_name": "adaexample"
+              },
+              "avatar": {
+                "__typename": "UserAvatar",
+                "image_url": "https://example.invalid/ada.png"
+              }
+            }
+          }
+        ]
+      },
+      "username_change_warning_text": null,
+      "username_change_warning_header": null,
+      "username_change_warning_body": null,
+      "message_pull_version": null,
+      "max_user_sequence_id": null
+    }
+  }
+}

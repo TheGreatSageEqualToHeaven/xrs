@@ -1,0 +1,7 @@
+<!-- Source: res/drawable/ic_vector_bar_chart.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Views / analytics (filled)">
+<path d="M6 21H4V11H6V21Z" fill="currentColor"/>
+<path d="M10.6602 21H8.66016V3H10.6602V21Z" fill="currentColor"/>
+<path d="M15.3301 21H13.3301V14H15.3301V21Z" fill="currentColor"/>
+<path d="M20 21H18V8H20V21Z" fill="currentColor"/>
+</svg>

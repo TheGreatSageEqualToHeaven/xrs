@@ -1,0 +1,6 @@
+<!-- Source: res/drawable/ic_vector_live.xml | original fillColor/strokeColor: #fff, #f91880 | original colors preserved (not tintable) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="84.0" height="84.0" viewBox="0 0 84.0 84.0" role="img" aria-label="Live badge">
+<path d="M0,42 A42,42,0,1,1,84,42 A42,42,0,1,1,0,42Z" fill="#ffffff" fill-rule="evenodd" opacity="0.3"/>
+<path d="M8,42 A34,34,0,1,1,76,42 A34,34,0,1,1,8,42Z" fill="#ffffff" fill-rule="evenodd"/>
+<path d="M42.572 22c-1.837 0,-3.595,.247,-5.275,.672A7.847 7.847 0 0 1 42 29.857a7.86 7.86 0 0 1,-7.858 7.861 7.861 7.861 0 0 1,-7.857,-7.861c0,-.013,.005,-.02,.005,-.036C23.595 33.296 22 37.693 22 42.572 22 53.045 30.957 62 42.572 62 53.047 62 62 53.047 62 42.572 62 30.955 53.045 22 42.572 22" fill="#f91880" fill-rule="evenodd"/>
+</svg>

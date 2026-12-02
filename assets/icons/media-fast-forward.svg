@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_fastforward.xml | original fillColor/strokeColor: #ff000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Fast forward">
+<path d="M11,13.67V22l12,-10L11,2v8.33L1,2v20l10,-8.33Z" fill="currentColor"/>
+</svg>

@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_hash.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="Hashtag">
+<path d="M10.64 3.15691L10.28 6.74991H15.27L15.65 2.85791L18.64 3.15691L18.28 6.74991H21.25V9.24991H18.03L17.48 14.7499H20.25V17.2499H17.23L16.84 21.1419L13.86 20.8429L14.22 17.2499H9.23L8.84 21.1419L5.86 20.8429L6.22 17.2499H2.75V14.7499H6.47L7.02 9.24991H3.75V6.74991H7.27L7.65 2.85791L10.64 3.15691ZM14.47 14.7499L15.02 9.24991H10.03L9.48 14.7499H14.47Z" fill="currentColor"/>
+</svg>

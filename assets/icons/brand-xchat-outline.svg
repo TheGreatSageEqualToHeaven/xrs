@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_xchat_stroke.xml | original fillColor/strokeColor: #ff000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24.0" height="24.0" viewBox="0 0 24.0 24.0" role="img" aria-label="X Chat">
+<path d="M12 4c-4.418 0,-8 3.582,-8 8 0 1.268 0.294 2.465 0.818 3.528 0.144 0.292 0.196 0.634 0.126 0.973l-0.665 3.242 3.373,-0.631c0.323,-0.06 0.647,-0.011 0.927 0.122C9.615 19.725 10.774 20 12 20c4.418 0 8,-3.582 8,-8s-3.582,-8,-8,-8zM3.547 19.88s0.001 0 0 0zM2 12C2 6.477 6.477 2 12 2s10 4.477 10 10,-4.477 10,-10 10c-1.473 0,-2.874,-0.319,-4.136,-0.893l-3.949 0.739c-1.047 0.196,-1.959,-0.732,-1.745,-1.776l0.781,-3.808C2.341 14.968 2 13.523 2 12z" fill="currentColor" fill-rule="evenodd"/>
+</svg>

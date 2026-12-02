@@ -1,0 +1,4 @@
+<!-- Source: res/drawable/ic_vector_close_nomargin.xml | original fillColor/strokeColor: #000000 | neutral fill/stroke mapped to currentColor -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16.0" height="16.0" viewBox="0 0 16.0 16.0" role="img" aria-label="Close (tight viewport)">
+<path d="M15.4141 1.41406L9.12109 7.70703L15.4141 14L14 15.4141L7.70703 9.12109L1.41406 15.4141L0 14L6.29297 7.70703L0 1.41406L1.41406 0L7.70703 6.29297L14 0L15.4141 1.41406Z" fill="currentColor"/>
+</svg>
