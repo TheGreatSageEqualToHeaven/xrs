@@ -149,3 +149,15 @@ counter includes data derived from twitter-text, see
 The icons in `assets/icons` are taken from X's Android app so the interface can
 match the official client. They belong to X Corp and are not covered by the MIT
 license.
+
+## Model Disclosure
+
+The following models were used during development:
+
+- Claude Opus 5.5
+- DeepSeek V4.1 Flash
+- GPT-6.2 Sol
+- GPT-6 Luna
+- GLM-5.3
+- Nemotron 3.5 Lightning
+- Hy4 Flash
