@@ -556,6 +556,10 @@ const COVERED_CHORDS: &[(&str, &str)] = &[
     ("escape", "Esc"),
 ];
 
+/// The key context for shortcuts that must not fire while a text field
+/// has focus: the text input's own context is absent from the stack.
+const TYPING_FREE: &str = "!TextInput";
+
 /// Registers shell keyboard shortcuts.
 #[expect(
     clippy::too_many_lines,
@@ -583,11 +587,11 @@ pub fn bind_keys(cx: &mut App) {
         KeyBinding::new("right", NextTab, Some("home-tabs")),
         // And the search results page, which has the same kind of list.
         // Its tab strip steps with Left/Right too, like x-web's tablist.
-        KeyBinding::new("left", PreviousTab, Some("search")),
-        KeyBinding::new("right", NextTab, Some("search")),
-        KeyBinding::new("j", NextPost, Some("search")),
-        KeyBinding::new("k", PreviousPost, Some("search")),
-        KeyBinding::new("enter", OpenSelected, Some("search")),
+        KeyBinding::new("left", PreviousTab, Some("search && !TextInput")),
+        KeyBinding::new("right", NextTab, Some("search && !TextInput")),
+        KeyBinding::new("j", NextPost, Some("search && !TextInput")),
+        KeyBinding::new("k", PreviousPost, Some("search && !TextInput")),
+        KeyBinding::new("enter", OpenSelected, Some("search && !TextInput")),
         // Timelines: Home, profile tabs, the focal post's replies, bookmarks,
         // history, lists and communities all carry the same "posts" context,
         // so j/k walk the rows and the per-post keys act on the selected one.
@@ -604,7 +608,9 @@ pub fn bind_keys(cx: &mut App) {
         KeyBinding::new("o", ExpandMediaSelected, Some("posts")),
         KeyBinding::new("u", MuteSelected, Some("posts")),
         KeyBinding::new("x", BlockSelected, Some("posts")),
-        KeyBinding::new("n", NewPost, None),
+        // Single-key shortcuts stand down while a text field has focus, so
+        // the letter is typed instead (x-web ignores them in inputs too).
+        KeyBinding::new("n", NewPost, Some(TYPING_FREE)),
         KeyBinding::new("alt-1", GoHome, None),
         KeyBinding::new("alt-2", GoExplore, None),
         KeyBinding::new("alt-3", GoNotifications, None),
@@ -626,9 +632,9 @@ pub fn bind_keys(cx: &mut App) {
         KeyBinding::new("end", EndOfTimeline, None),
         KeyBinding::new("up", ScrollUp, None),
         KeyBinding::new("down", ScrollDown, None),
-        KeyBinding::new(".", LoadNewPosts, None),
-        KeyBinding::new("?", ShowShortcuts, None),
-        KeyBinding::new("shift-/", ShowShortcuts, None),
+        KeyBinding::new(".", LoadNewPosts, Some(TYPING_FREE)),
+        KeyBinding::new("?", ShowShortcuts, Some(TYPING_FREE)),
+        KeyBinding::new("shift-/", ShowShortcuts, Some(TYPING_FREE)),
         KeyBinding::new("ctrl-q", Quit, None),
         KeyBinding::new("escape", Dismiss, None),
     ]);
@@ -775,6 +781,19 @@ pub(super) fn dismiss_layers(cx: &mut App) -> bool {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn single_key_shortcuts_stand_down_inside_a_text_field() {
+        use gpui::{KeyBindingContextPredicate, KeyContext};
+        let free = KeyBindingContextPredicate::parse(super::TYPING_FREE).expect("predicate");
+        let page = KeyContext::parse("search").expect("context");
+        let field = KeyContext::parse(crate::ui::input::KEY_CONTEXT).expect("context");
+        assert!(free.eval(std::slice::from_ref(&page)));
+        assert!(!free.eval(&[page.clone(), field.clone()]));
+        let search = KeyBindingContextPredicate::parse("search && !TextInput").expect("predicate");
+        assert!(search.eval(std::slice::from_ref(&page)));
+        assert!(!search.eval(&[page, field]));
+    }
+
     use super::{COVERED_CHORDS, ESCAPE_CHAIN, EscapeDismiss, SHEET, SheetGroup};
     use crate::shell::layer::Layer;
     use std::collections::BTreeSet;
